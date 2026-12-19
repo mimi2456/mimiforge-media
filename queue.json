@@ -1,0 +1,47 @@
+{
+ "_readme": "Upload queue for the Daily Shorts task. Order = posting order. A video is done once Buffer has a scheduled or sent post with its YouTube title (YouTube) or its caption's first line (TikTok). ready:false = file not pushed yet, skip it.",
+ "videos": [
+  {
+   "id": "ep04_wisp",
+   "kind": "animation",
+   "file": "clips/animations/ep04_wisp.mp4",
+   "youtube": {
+    "title": "In this nursery, the lights NEVER go out (Roblox animation)",
+    "description": "Did YOURS go dark on night one?\n\n▶ Play Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n#roblox #robloxanimation #blender #lightsoutnursery #creepy"
+   },
+   "tiktok": {
+    "caption": "In this nursery, the lights never go out. Did YOURS go dark on night one?\n\n#roblox #robloxanimation #blender #lightsoutnursery #creepy"
+   },
+   "pin_comment": "Did you relight it in time on your first night? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep05_mossy",
+   "kind": "animation",
+   "file": "clips/animations/ep05_mossy.mp4",
+   "youtube": {
+    "title": "In this nursery, it's NEVER allowed to get quiet (Roblox animation)",
+    "description": "What would YOU play for Mossy?\n\n▶ Play Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n#roblox #robloxanimation #blender #lightsoutnursery #funny"
+   },
+   "tiktok": {
+    "caption": "In this nursery, it's never allowed to get quiet. What would YOU play for Mossy?\n\n#roblox #robloxanimation #blender #lightsoutnursery #funny"
+   },
+   "pin_comment": "What song would you wind the music box to? 🎵👇",
+   "ready": true
+  },
+  {
+   "id": "ep06_drip",
+   "kind": "animation",
+   "file": "clips/animations/ep06_drip.mp4",
+   "youtube": {
+    "title": "Drip's blanket goes COLD every 40 seconds (Roblox animation)",
+    "description": "How many trips would YOU make?\n\n▶ Play Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n#roblox #robloxanimation #blender #lightsoutnursery #funny"
+   },
+   "tiktok": {
+    "caption": "Drip's blanket goes cold every 40 seconds. How many trips would YOU make?\n\n#roblox #robloxanimation #blender #lightsoutnursery #funny"
+   },
+   "pin_comment": "How many hearth trips before you'd quit? 🔥👇",
+   "ready": true
+  }
+ ]
+}
