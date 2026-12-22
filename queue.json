@@ -1,6 +1,60 @@
 {
- "_readme": "Upload queue for the Daily Shorts task. Order = posting order. A video is done once Buffer has a scheduled or sent post with its YouTube title (YouTube) or its caption's first line (TikTok). ready:false = file not pushed yet, skip it.",
+ "_readme": "Upload queue for the daily Shorts task (daily-shorts-buffer). Order = posting order. YouTube + TikTok go out through Zernio, Instagram through Buffer with the TikTok caption. Optional \"platforms\" limits a video to those platforms (EP01-EP03: Instagram only, never upload them to YouTube or TikTok again). Done = Zernio has a post with external_id = id (or an older post is on the channel / in Shorts/youtube_uploads.json); Instagram: Buffer has a post whose text starts with the caption's first line. ready:false = file not pushed yet, skip it.",
  "videos": [
+  {
+   "id": "ep01_bobbin",
+   "kind": "animation",
+   "file": "clips/animations/ep01_bobbin.mp4",
+   "platforms": [
+    "instagram"
+   ],
+   "youtube": {
+    "title": "You can NEVER look at Bobbin (Roblox animation)",
+    "description": ""
+   },
+   "tiktok": {
+    "caption": "In this nursery, you can never look at Bobbin. How long did YOU last? 👀\n\n#roblox #robloxanimation #blender #lightsoutnursery #horror"
+   },
+   "pin_comment": "How long did YOU last? 👇",
+   "ready": true,
+   "note": "Instagram only: already on YouTube (CDaUbBCsBHM) and TikTok since 18-20 Dec 2026."
+  },
+  {
+   "id": "ep02_clatter",
+   "kind": "animation",
+   "file": "clips/animations/ep02_clatter.mp4",
+   "platforms": [
+    "instagram"
+   ],
+   "youtube": {
+    "title": "In this nursery, you're NOT allowed to run (Roblox animation) #roblox #robloxjumpscare #robloxgames",
+    "description": ""
+   },
+   "tiktok": {
+    "caption": "One victory run ruined EVERYTHING. Who would you put next to Copycat?\n\n#roblox #robloxanimation #blender #lightsoutnursery #funny"
+   },
+   "pin_comment": "Who would you put next to Copycat? 👇",
+   "ready": true,
+   "note": "Instagram only: already on YouTube (7QsMDjGXl34) and TikTok since 18-20 Dec 2026."
+  },
+  {
+   "id": "ep03_hollow",
+   "kind": "animation",
+   "file": "clips/animations/ep03_hollow.mp4",
+   "platforms": [
+    "instagram"
+   ],
+   "youtube": {
+    "title": "NEVER tuck in Hollow (Roblox animation) #roblox #robloxjumpscare #newgameinroblox #robloxgames",
+    "description": ""
+   },
+   "tiktok": {
+    "caption": "Never tuck in Hollow. Which hint would YOU trust?\n\n#roblox #robloxanimation #blender #lightsoutnursery #creepy"
+   },
+   "pin_comment": "Which hint would YOU trust? 👇",
+   "ready": true,
+   "note": "Instagram only: already on YouTube (9K4YVTJKo2E) and TikTok since 18-20 Dec 2026."
+  },
   {
    "id": "ep04_wisp",
    "kind": "animation",
@@ -13,8 +67,8 @@
     "caption": "In this nursery, the lights never go out. Did YOURS go dark on night one?\n\n#roblox #robloxanimation #blender #lightsoutnursery #creepy"
    },
    "pin_comment": "Did you relight it in time on your first night? 👇",
-   "ready": false,
-   "note": "Fully scheduled 19 Dec: YouTube uploaded via Windsor (video snXi3Uz-068, publishes 22 Dec 19:30), TikTok Buffer post 22 Dec 19:30. ready:false so the old Buffer logic doesn't add a second YouTube copy."
+   "ready": true,
+   "note": "YouTube: video snXi3Uz-068 was uploaded through Windsor on 19 Dec and publishes 22 Dec 19:30 (in Shorts/youtube_uploads.json): never upload it again."
   },
   {
    "id": "ep05_mossy",
