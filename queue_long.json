@@ -324,7 +324,7 @@
    ],
    "made_for_kids": false,
    "pin_comment": "Who was number eleven?",
-   "ready": true
+   "ready": false
   },
   {
    "id": "long_pudge-turned-into-a-balloon",
@@ -343,7 +343,7 @@
    ],
    "made_for_kids": false,
    "pin_comment": "What was sleeping up there?",
-   "ready": true
+   "ready": false
   },
   {
    "id": "long_10-babies-vs-1-obby",
@@ -362,7 +362,7 @@
    ],
    "made_for_kids": false,
    "pin_comment": "What is your worst obby fail?",
-   "ready": true
+   "ready": false
   },
   {
    "id": "long_the-magic-crayon",
@@ -381,7 +381,7 @@
    ],
    "made_for_kids": false,
    "pin_comment": "Which one did they keep?",
-   "ready": true
+   "ready": false
   },
   {
    "id": "long_nobody-plays-with-hollow",
@@ -401,7 +401,7 @@
    ],
    "made_for_kids": false,
    "pin_comment": "Would you be his friend?",
-   "ready": true
+   "ready": false
   }
  ]
 }
