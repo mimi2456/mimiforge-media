@@ -3,10 +3,12 @@
     python tools/add_longform.py <name> <video.mp4> <thumbnail.jpg> <text.txt> --ok "<Matěj's words>"
         [--tags "a,b,c"]                  extra YouTube tags
         [--publish-at 2027-02-14T15:00]   only for a video that belongs to one date (Prague time)
+        [--not-for-kids]                  only for a video that is NOT made for kids (default: made for kids)
         [--first]                         put it at the front of the queue instead of the end
         [--dry]                           show the entry, change nothing
 
-text.txt has three parts, each under its own heading line: TITLE, DESCRIPTION, PINNED COMMENT.
+text.txt has these parts, each under its own heading line: TITLE, DESCRIPTION, and PINNED COMMENT.
+PINNED COMMENT is only for --not-for-kids: YouTube turns comments off on videos made for kids.
 The script copies the files to clips/longform/, adds the entry, commits, pushes main and checks the links.
 It posts nothing: the daily task "daily-shorts-buffer" (about 20:17) puts it in the next free long-form slot.
 """
@@ -44,7 +46,8 @@ def git(*a):
 args = sys.argv[1:]
 dry = "--dry" in args
 first = "--first" in args
-args = [a for a in args if a not in ("--dry", "--first")]
+kids = "--not-for-kids" not in args
+args = [a for a in args if a not in ("--dry", "--first", "--not-for-kids")]
 ok, tags, publish_at = take("--ok"), take("--tags", ""), take("--publish-at")
 if len(args) != 4:
     sys.exit(__doc__)
@@ -55,18 +58,20 @@ if not re.fullmatch(r"[a-z0-9-]+", name):
     sys.exit("name: only a-z, 0-9 and -")
 eid = "long_" + name
 
-m = re.match(r"\s*TITLE\s*\n(.*?)\n\s*DESCRIPTION\s*\n(.*?)\n\s*PINNED COMMENT\s*\n(.*)\Z",
+m = re.match(r"\s*TITLE\s*\n(.*?)\n\s*DESCRIPTION\s*\n(.*?)(?:\n\s*PINNED COMMENT\s*\n(.*))?\Z",
              open(text, encoding="utf-8-sig").read(), re.S)
 if not m:
-    sys.exit("text file needs the headings TITLE, DESCRIPTION and PINNED COMMENT, in this order")
-title, desc, pin = (x.strip() for x in m.groups())
+    sys.exit("text file needs the headings TITLE and DESCRIPTION, in this order")
+title, desc, pin = ((x or "").strip() for x in m.groups())
 bad = []
 if not title or len(title) > 100 or "\n" in title:
     bad.append("title must be one line of 1-100 characters")
 if not desc or len(desc.encode()) > 5000 or "<" in title + desc or ">" in title + desc:
     bad.append("description must be 1-5000 bytes; no < or > in title or description")
-if not pin:
-    bad.append("pinned comment is empty")
+if not kids and not pin:
+    bad.append("PINNED COMMENT is missing")
+if kids and re.search(r"\bcomment", title + " " + desc, re.I):
+    bad.append("don't ask for comments: they are off on videos made for kids")
 if "16+" in title + desc + pin:
     bad.append("never mention 16+")
 mb = os.path.getsize(video) / 1e6
@@ -90,7 +95,9 @@ if len(",".join(all_tags)) > 480:
 rel = f"clips/longform/{name}.mp4"
 rel_t = f"clips/longform/{name}-thumbnail{os.path.splitext(thumb)[1].lower()}"
 entry = {"id": eid, "video_url": RAW + rel, "thumbnail_url": RAW + rel_t, "title": title,
-         "description": desc, "pin_comment": pin, "tags": all_tags}
+         "description": desc, "tags": all_tags, "made_for_kids": kids}
+if not kids:
+    entry["pin_comment"] = pin
 if publish_at:
     entry["publish_at"] = publish_at
 entry["ready"] = True
