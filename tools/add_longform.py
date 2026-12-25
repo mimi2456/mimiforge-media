@@ -2,7 +2,7 @@
 
     python tools/add_longform.py <name> <video.mp4> <thumbnail.jpg> <text.txt> --ok "<Matěj's words>"
         [--tags "a,b,c"]                  extra YouTube tags
-        [--publish-at 2027-02-14T15:00]   only for a video that belongs to one date (Prague time)
+        [--publish-at 2027-02-14T18:30]   only for a video that belongs to one date (Prague time)
         [--for-kids]                      only for a video that IS made for kids (default: not made for kids)
         [--first]                         put it at the front of the queue instead of the end
         [--dry]                           show the entry, change nothing
@@ -10,7 +10,8 @@
 text.txt has these parts, each under its own heading line: TITLE, DESCRIPTION, and PINNED COMMENT.
 Leave PINNED COMMENT out with --for-kids: YouTube turns comments off on videos made for kids.
 The script copies the files to clips/longform/, adds the entry, commits, pushes main and checks the links.
-It posts nothing: the daily task "daily-shorts-buffer" (about 20:17) puts it in the next free long-form slot.
+It posts nothing: the daily task "daily-shorts-buffer" (about 20:17) schedules it. ONE long video a day at 18:30 Prague
+(Matej, 25 Dec 2026): without --publish-at the script picks the first free day itself.
 """
 import datetime
 import json
@@ -108,6 +109,15 @@ if dry:
 git("pull", "-q")
 qp = os.path.join(REPO, "queue_long.json")
 q = json.load(open(qp, encoding="utf-8"))
+if not publish_at:
+    # one long video a day at 18:30 (Matej, 25 Dec 2026): the first free day after all the planned ones
+    taken = {v["publish_at"][:10] for v in q["videos"] if v.get("publish_at")}
+    day = max(datetime.date.today() + datetime.timedelta(days=1), datetime.date(2026, 12, 26))
+    while day.isoformat() in taken:
+        day += datetime.timedelta(days=1)
+    entry["publish_at"] = day.isoformat() + "T18:30"
+elif any((v.get("publish_at") or "")[:10] == publish_at[:10] for v in q["videos"]):
+    sys.exit(f"there is already a long video on {publish_at[:10]}: only one a day")
 if any(v["id"] == eid for v in q["videos"]):
     sys.exit(f"{eid} is already in queue_long.json: use another name")
 os.makedirs(os.path.join(REPO, "clips", "longform"), exist_ok=True)
@@ -130,4 +140,4 @@ for url in (entry["video_url"], entry["thumbnail_url"]):
             pass
         time.sleep(6)
     print(f"HTTP {code}  {url}")
-print(f"QUEUED {eid}: the 20:17 task puts it in the next free 10:00/15:00/18:30/21:00 slot on YouTube")
+print(f"QUEUED {eid}: goes out on YouTube on {entry['publish_at']} (Prague); the 20:17 task schedules it")
