@@ -1,293 +1,311 @@
 {
- "_readme": "Upload queue for LONG-FORM YouTube videos (landscape). YouTube only: never TikTok or Instagram. Order = posting order. The daily task daily-shorts-buffer (about 20:17) fills the long-form slots 10:00, 15:00, 18:30 and 21:00 Prague for the next 3 days through Zernio. Done = Zernio has a post with external_id = id. The first 18 were scheduled by hand on 25 Dec 2026 (25 Dec - 1 Jan), so they are all done. made_for_kids = YouTube's audience setting (Matej, 25 Dec 2026: long-form videos are for kids, so true). Kids videos have no comments, so they get no first comment. Optional publish_at (Prague time) = this video goes out at exactly that time. ready:false = skip it. Add videos with tools/add_longform.py, only after Matěj's OK. Shorts are in queue.json. The files (main: clips/longform, branch longform-videos) must stay in place until the video is on YouTube.",
- "videos": [
-  {
-   "id": "long_santa-vs-monster-babies",
-   "video_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/santa-vs-monster-babies.mp4",
-   "thumbnail_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/santa-vs-monster-babies-thumbnail.jpg",
-   "title": "SANTA vs 10 MONSTER BABIES (Roblox Christmas animation)",
-   "description": "One chimney. Ten sleeping monster babies. One very loud Santa.\nHe has to deliver the presents without waking anybody.\n\nPlay Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n0:00 One night a year\n0:08 The chimney\n0:21 The cookies\n0:35 Never look at Bobbin\n0:47 One of them is moving\n0:59 10 out of 10 awake\n1:16 The new delivery team\n1:26 Merry Christmas!\n1:35 What did you get?\n\n#roblox #robloxanimation #lightsoutnursery #christmas #santa",
-   "tags": [
-    "roblox",
-    "roblox animation",
-    "lights out nursery",
-    "monster babies",
-    "mimi forge studio"
-   ],
-   "made_for_kids": true,
-   "ready": true
-  },
-  {
-   "id": "long_what-babies-do-at-night",
-   "video_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/what-babies-do-at-night.mp4",
-   "thumbnail_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/what-babies-do-at-night-thumbnail.jpg",
-   "title": "WHAT BABIES DO AT NIGHT: security camera footage (Roblox animation)",
-   "description": "Someone keeps eating the cookies, so we installed security cameras. We should not have looked.\n\nPlay Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n0:00 We got cameras\n0:08 Cam 1: Bedroom\n0:22 Cam 2: Kitchen\n0:37 Cam 3: Hallway\n0:49 2:22 AM\n0:59 Cam 4: Break room\n1:12 One minute left\n1:23 Cam 5: ???\n1:42 Who is the most guilty?\n\n#roblox #robloxanimation #lightsoutnursery #securitycamera #funny",
-   "tags": [
-    "roblox",
-    "roblox animation",
-    "lights out nursery",
-    "monster babies",
-    "mimi forge studio"
-   ],
-   "made_for_kids": true,
-   "ready": true
-  },
-  {
-   "id": "long_what-would-pudge-eat",
-   "video_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/what-would-pudge-eat.mp4",
-   "thumbnail_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/what-would-pudge-eat-thumbnail.jpg",
-   "title": "WHAT WOULD PUDGE EAT? Size comparison: crumb to SUN (Roblox animation)",
-   "description": "From a 5 mm crumb to the Sun. One hungry baby. One question: eats it?\n\nPlay Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n0:00 Pudge eats everything\n0:07 Crumb to cookie jar\n0:19 Pudge to fridge\n0:32 Tree to mountain\n0:47 Moon to Sun\n1:00 Pudge's hunger\n1:08 Still hungry\n1:15 What should Pudge eat next?\n\n#roblox #robloxanimation #lightsoutnursery #sizecomparison #funny",
-   "tags": [
-    "roblox",
-    "roblox animation",
-    "lights out nursery",
-    "monster babies",
-    "mimi forge studio"
-   ],
-   "made_for_kids": true,
-   "ready": true
-  },
-  {
-   "id": "long_which-monster-baby-are-you",
-   "video_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/which-monster-baby-are-you.mp4",
-   "thumbnail_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/which-monster-baby-are-you-thumbnail.jpg",
-   "title": "WHICH MONSTER BABY ARE YOU? (Roblox quiz)",
-   "description": "5 questions. Pick A, B, C or D and count your letters.\nThe results are at the end. No cheating, Copycat.\n\nPlay Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n0:00 How it works\n0:09 Question 1\n0:19 Question 2\n0:30 Question 3\n0:41 Question 4\n0:51 Question 5\n1:02 Mostly A\n1:10 Mostly B\n1:17 Mostly C\n1:25 Mostly D\n1:32 A bit of everything\n1:40 Which one did you get?\n\n#roblox #robloxanimation #lightsoutnursery #quiz #whichoneareyou",
-   "tags": [
-    "roblox",
-    "roblox animation",
-    "lights out nursery",
-    "monster babies",
-    "mimi forge studio"
-   ],
-   "made_for_kids": true,
-   "ready": true
-  },
-  {
-   "id": "long_the-floor-is-lava",
-   "video_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/the-floor-is-lava.mp4",
-   "thumbnail_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/the-floor-is-lava-thumbnail.jpg",
-   "title": "THE FLOOR IS LAVA: 12 players, 1 winner (Roblox animation)",
-   "description": "12 players. Real lava. One of them has been asleep since minute zero.\n\nPlay Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n0:00 12 players\n0:13 The hat and the cookie\n0:31 Rule 14\n0:47 Rule 15\n1:07 Final three\n1:33 Who should have won?\n\n#roblox #robloxanimation #lightsoutnursery #thefloorislava #funny",
-   "tags": [
-    "roblox",
-    "roblox animation",
-    "lights out nursery",
-    "monster babies",
-    "mimi forge studio"
-   ],
-   "made_for_kids": true,
-   "ready": true
-  },
-  {
-   "id": "long_if-babies-had-jobs",
-   "video_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/if-babies-had-jobs.mp4",
-   "thumbnail_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/if-babies-had-jobs-thumbnail.jpg",
-   "title": "IF MONSTER BABIES HAD JOBS (Roblox animation)",
-   "description": "The rent is due, so the babies got jobs.\nNine careers. Honest reviews. One library that no longer exists.\n\nPlay Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n0:00 The rent is due\n0:07 Firefighter\n0:17 Chef\n0:26 Security guard\n0:37 Librarian\n0:46 Mattress tester\n0:55 Carpenter\n1:05 Lighthouse\n1:14 Tour guide\n1:24 Office copier\n1:34 Employee of the year?\n\n#roblox #robloxanimation #lightsoutnursery #jobs #funny",
-   "tags": [
-    "roblox",
-    "roblox animation",
-    "lights out nursery",
-    "monster babies",
-    "mimi forge studio"
-   ],
-   "made_for_kids": true,
-   "ready": true
-  },
-  {
-   "id": "long_nursery-fails",
-   "video_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/nursery-fails.mp4",
-   "thumbnail_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/nursery-fails-thumbnail.jpg",
-   "title": "NURSERY FAILS: the 9 funniest moments of the night shift (Roblox animation)",
-   "description": "9 fails, 10 monster babies, 2 caretakers who should not have this job.\nWhich one was the funniest?\n\nPlay Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n0:00 Intro\n0:11 #9 The Cookie\n0:40 #8 Don't Look at Bobbin\n1:10 #7 No Running\n1:40 #6 The Hat Show\n2:09 #5 Do Not Tuck Hollow\n2:40 #4 Bedtime\n3:06 #3 Copycat\n3:39 #2 Lights Out\n4:08 #1 3:59 AM\n4:45 Which one was the funniest?\n\n#roblox #robloxanimation #lightsoutnursery #funny #animation",
-   "tags": [
-    "roblox",
-    "roblox animation",
-    "lights out nursery",
-    "monster babies",
-    "mimi forge studio"
-   ],
-   "made_for_kids": true,
-   "ready": true
-  },
-  {
-   "id": "long_cookie-heist",
-   "video_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/cookie-heist.mp4",
-   "thumbnail_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/cookie-heist-thumbnail.jpg",
-   "title": "THE COOKIE HEIST: 10 babies vs 2 sleeping guards (Roblox animation)",
-   "description": "10 monster babies. 1 cookie jar. 0 self-control.\nThe plan had three steps. Nobody was listening.\n\nPlay Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n0:00 Intro\n0:08 The cookie jar\n0:24 The plan\n0:38 The crew\n0:58 Step 1: Blend in\n1:24 Step 2: The ducks\n1:55 Step 3: Teamwork\n2:25 Opening the jar\n2:39 Who did it?\n3:05 Who was the best thief?\n\n#roblox #robloxanimation #lightsoutnursery #funny #heist",
-   "tags": [
-    "roblox",
-    "roblox animation",
-    "lights out nursery",
-    "monster babies",
-    "mimi forge studio"
-   ],
-   "made_for_kids": true,
-   "ready": true
-  },
-  {
-   "id": "long_pov-who-are-you",
-   "video_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/pov-who-are-you.mp4",
-   "thumbnail_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/pov-who-are-you-thumbnail.jpg",
-   "title": "POV: nobody will look at you. Guess who you are (Roblox animation)",
-   "description": "You wake up in a nursery. Everyone walks backwards. One man has a bucket on his head.\nThree clues. Can you guess who you are before the end?\n\nPlay Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n0:00 You wake up\n0:12 Clue 1\n0:28 Clue 2\n0:46 Making friends\n1:09 The sign\n1:22 Clue 3\n1:42 Bedtime story\n1:59 The moon\n2:13 The party\n2:32 The answer\n2:51 Which clue gave it away?\n\n#roblox #robloxanimation #lightsoutnursery #pov #funny",
-   "tags": [
-    "roblox",
-    "roblox animation",
-    "lights out nursery",
-    "monster babies",
-    "mimi forge studio"
-   ],
-   "made_for_kids": true,
-   "ready": true
-  },
-  {
-   "id": "long_night-1-vs-night-365",
-   "video_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/night-1-vs-night-365.mp4",
-   "thumbnail_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/night-1-vs-night-365-thumbnail.jpg",
-   "title": "NIGHT 1 vs NIGHT 365 as a monster babysitter (Roblox animation)",
-   "description": "Night 1: 22 seconds. Night 365: he has seen things.\nWatch the counter in the corner.\n\nPlay Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n0:00 Night 1\n0:32 Night 10\n0:59 Night 50\n1:29 Night 100\n1:58 Night 365\n2:29 Which night are you?\n\n#roblox #robloxanimation #lightsoutnursery #funny #babysitter",
-   "tags": [
-    "roblox",
-    "roblox animation",
-    "lights out nursery",
-    "monster babies",
-    "mimi forge studio"
-   ],
-   "made_for_kids": true,
-   "ready": true
-  },
-  {
-   "id": "long_baby-talent-show",
-   "video_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/baby-talent-show.mp4",
-   "thumbnail_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/baby-talent-show-thumbnail.jpg",
-   "title": "BABY TALENT SHOW: 6 acts, 3 terrible judges (Roblox animation)",
-   "description": "Six monster babies. One stage. One judge is asleep and one ate the pencils.\n\nPlay Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n0:00 The judges\n0:13 Act 1: Magic\n0:28 Act 2: Juggling\n0:44 Act 3: Opera\n0:59 Act 4: Disappearing\n1:14 Act 5: Dancing\n1:31 Act 6: Staring\n1:53 Who had the best act?\n\n#roblox #robloxanimation #lightsoutnursery #talentshow #funny",
-   "tags": [
-    "roblox",
-    "roblox animation",
-    "lights out nursery",
-    "monster babies",
-    "mimi forge studio"
-   ],
-   "made_for_kids": true,
-   "ready": true
-  },
-  {
-   "id": "long_babies-run-the-nursery",
-   "video_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/babies-run-the-nursery.mp4",
-   "thumbnail_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/babies-run-the-nursery-thumbnail.jpg",
-   "title": "BABIES RUN THE NURSERY: the adults have rules now (Roblox animation)",
-   "description": "Two caretakers have not slept in 3 weeks. The babies had a meeting.\nFive rules. Zero excuses.\n\nPlay Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n0:00 The meeting\n0:12 Rule 1: No phones\n0:25 Rule 2: Vegetables\n0:43 Rule 3: Bath time\n0:56 Rule 4: No monsters\n1:13 Rule 5: Sleep\n1:32 The morning\n1:45 Which baby would you hire?\n\n#roblox #robloxanimation #lightsoutnursery #funny #cute",
-   "tags": [
-    "roblox",
-    "roblox animation",
-    "lights out nursery",
-    "monster babies",
-    "mimi forge studio"
-   ],
-   "made_for_kids": true,
-   "ready": true
-  },
-  {
-   "id": "long_monster-baby-dreams",
-   "video_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/monster-baby-dreams.mp4",
-   "thumbnail_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/monster-baby-dreams-thumbnail.jpg",
-   "title": "WHAT DO MONSTER BABIES DREAM ABOUT? (Roblox animation)",
-   "description": "They are finally asleep. This is what happens inside.\nSeven babies, seven dreams, and one very tired babysitter.\n\nPlay Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n0:00 Finally asleep\n0:09 1: Pudge\n0:20 2: Drip\n0:31 3: Clatter\n0:42 4: Snowball\n0:53 5: Hollow\n1:04 6: Copycat\n1:15 7: Bobbin\n1:27 And me?\n1:44 Which dream was the best?\n\n#roblox #robloxanimation #lightsoutnursery #dreams #cute",
-   "tags": [
-    "roblox",
-    "roblox animation",
-    "lights out nursery",
-    "monster babies",
-    "mimi forge studio"
-   ],
-   "made_for_kids": true,
-   "ready": true
-  },
-  {
-   "id": "long_nursery-games",
-   "video_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/nursery-games.mp4",
-   "thumbnail_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/nursery-games-thumbnail.jpg",
-   "title": "NURSERY GAMES: 8 events, zero athletes (Roblox animation)",
-   "description": "Eight events. Ten monster babies. Two commentators who are also the only adults.\n\nPlay Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n0:00 Opening ceremony\n0:13 100 cm sprint\n0:30 High jump\n0:49 Synchronized swimming\n1:09 Weightlifting\n1:28 Staring contest\n1:51 Cookie eating\n2:08 Hide and seek\n2:31 Tug of war\n2:51 The podium\n3:03 Who deserved the gold?\n\n#roblox #robloxanimation #lightsoutnursery #funny #sports",
-   "tags": [
-    "roblox",
-    "roblox animation",
-    "lights out nursery",
-    "monster babies",
-    "mimi forge studio"
-   ],
-   "made_for_kids": true,
-   "ready": true
-  },
-  {
-   "id": "long_cookie-court",
-   "video_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/cookie-court.mp4",
-   "thumbnail_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/cookie-court-thumbnail.jpg",
-   "title": "COOKIE COURT: who ate the last cookie? (Roblox animation)",
-   "description": "One empty jar. One suspect. Three useless witnesses.\nAnd a judge nobody can lie to.\n\nPlay Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n0:00 The last cookie\n0:08 The evidence\n0:20 The witnesses\n0:34 Judge Bobbin\n0:47 The verdict\n0:59 Was it fair?\n\n#roblox #robloxanimation #lightsoutnursery #court #funny",
-   "tags": [
-    "roblox",
-    "roblox animation",
-    "lights out nursery",
-    "monster babies",
-    "mimi forge studio"
-   ],
-   "made_for_kids": true,
-   "ready": true
-  },
-  {
-   "id": "long_monster-baby-school",
-   "video_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/monster-baby-school.mp4",
-   "thumbnail_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/monster-baby-school-thumbnail.jpg",
-   "title": "MONSTER BABY SCHOOL: first day, everyone fails (Roblox animation)",
-   "description": "Maths, art, science and one very small exam problem: somebody ate it.\n\nPlay Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n0:00 First day\n0:05 Lesson 1: Maths\n0:14 Lesson 2: Art\n0:23 Lesson 3: Science\n0:32 Exam results\n0:44 Next lesson?\n\n#roblox #robloxanimation #lightsoutnursery #school #funny",
-   "tags": [
-    "roblox",
-    "roblox animation",
-    "lights out nursery",
-    "monster babies",
-    "mimi forge studio"
-   ],
-   "made_for_kids": true,
-   "ready": true
-  },
-  {
-   "id": "long_new-years-eve",
-   "video_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/new-years-eve-monster-babies.mp4",
-   "thumbnail_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/new-years-eve-monster-babies-thumbnail.jpg",
-   "title": "NEW YEAR'S EVE with 10 MONSTER BABIES (Roblox animation)",
-   "description": "Ten sleeping babies. Fireworks in ten minutes. One party horn.\nCan we keep all ten asleep until midnight?\n\nPlay Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n0:00 23:50\n0:08 Earmuffs for everyone\n0:21 The party horn\n0:33 Countdown\n0:52 BOOM\n1:09 10 out of 10. On the roof.\n1:23 Your wish for 2027\n\n#roblox #robloxanimation #lightsoutnursery #newyear #fireworks",
-   "tags": [
-    "roblox",
-    "roblox animation",
-    "lights out nursery",
-    "monster babies",
-    "mimi forge studio"
-   ],
-   "made_for_kids": true,
-   "ready": true
-  },
-  {
-   "id": "long_nursery-compilation",
-   "video_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/nursery-compilation.mp4",
-   "thumbnail_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/nursery-compilation-thumbnail.jpg",
-   "title": "10 MONSTER BABIES vs 2 BABYSITTERS: 25 minute compilation (Roblox animation)",
-   "description": "Ten funny videos from the nursery in one. No talking, just chaos.\n\nPlay Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n0:00 Nursery fails\n4:45 What babies do at night\n6:28 The floor is lava\n8:01 The cookie heist\n11:07 POV: who are you?\n13:58 Night 1 vs Night 365\n16:27 Babies run the nursery\n18:13 Baby talent show\n20:06 Monster baby dreams\n21:50 Nursery games\n24:53 Which video was the best?\n\n#roblox #robloxanimation #lightsoutnursery #compilation #funny",
-   "tags": [
-    "roblox",
-    "roblox animation",
-    "lights out nursery",
-    "monster babies",
-    "mimi forge studio"
-   ],
-   "made_for_kids": true,
-   "ready": true
-  }
- ]
+  "_readme": "Upload queue for LONG-FORM YouTube videos (landscape). YouTube only: never TikTok or Instagram. Order = posting order. The daily task daily-shorts-buffer (about 20:17) fills the long-form slots 10:00, 15:00, 18:30 and 21:00 Prague for the next 3 days through Zernio. Done = Zernio has a post with external_id = id. The first 18 were scheduled by hand on 25 Dec 2026 (25 Dec - 1 Jan), so they are all done. made_for_kids = YouTube's audience setting (Matej, 25 Dec 2026: long-form videos are for kids, so true). Kids videos have no comments, so they get no first comment. Optional publish_at (Prague time) = this video goes out at exactly that time. ready:false = skip it. Add videos with tools/add_longform.py, only after Matěj's OK. Shorts are in queue.json. The files (main: clips/longform, branch longform-videos) must stay in place until the video is on YouTube.",
+  "videos": [
+    {
+      "id": "long_santa-vs-monster-babies",
+      "video_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/santa-vs-monster-babies.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/santa-vs-monster-babies-thumbnail.jpg",
+      "title": "SANTA vs 10 MONSTER BABIES (Roblox Christmas animation)",
+      "description": "One chimney. Ten sleeping monster babies. One very loud Santa.\nHe has to deliver the presents without waking anybody.\n\nPlay Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n0:00 One night a year\n0:08 The chimney\n0:21 The cookies\n0:35 Never look at Bobbin\n0:47 One of them is moving\n0:59 10 out of 10 awake\n1:16 The new delivery team\n1:26 Merry Christmas!\n1:35 What did you get?\n\n#roblox #robloxanimation #lightsoutnursery #christmas #santa",
+      "tags": [
+        "roblox",
+        "roblox animation",
+        "lights out nursery",
+        "monster babies",
+        "mimi forge studio"
+      ],
+      "made_for_kids": false,
+      "ready": true,
+      "pin_comment": "What did you get for Christmas?"
+    },
+    {
+      "id": "long_what-babies-do-at-night",
+      "video_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/what-babies-do-at-night.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/what-babies-do-at-night-thumbnail.jpg",
+      "title": "WHAT BABIES DO AT NIGHT: security camera footage (Roblox animation)",
+      "description": "Someone keeps eating the cookies, so we installed security cameras. We should not have looked.\n\nPlay Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n0:00 We got cameras\n0:08 Cam 1: Bedroom\n0:22 Cam 2: Kitchen\n0:37 Cam 3: Hallway\n0:49 2:22 AM\n0:59 Cam 4: Break room\n1:12 One minute left\n1:23 Cam 5: ???\n1:42 Who is the most guilty?\n\n#roblox #robloxanimation #lightsoutnursery #securitycamera #funny",
+      "tags": [
+        "roblox",
+        "roblox animation",
+        "lights out nursery",
+        "monster babies",
+        "mimi forge studio"
+      ],
+      "made_for_kids": false,
+      "ready": true,
+      "pin_comment": "Who is the most guilty? Comment 1 to 6!"
+    },
+    {
+      "id": "long_what-would-pudge-eat",
+      "video_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/what-would-pudge-eat.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/what-would-pudge-eat-thumbnail.jpg",
+      "title": "WHAT WOULD PUDGE EAT? Size comparison: crumb to SUN (Roblox animation)",
+      "description": "From a 5 mm crumb to the Sun. One hungry baby. One question: eats it?\n\nPlay Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n0:00 Pudge eats everything\n0:07 Crumb to cookie jar\n0:19 Pudge to fridge\n0:32 Tree to mountain\n0:47 Moon to Sun\n1:00 Pudge's hunger\n1:08 Still hungry\n1:15 What should Pudge eat next?\n\n#roblox #robloxanimation #lightsoutnursery #sizecomparison #funny",
+      "tags": [
+        "roblox",
+        "roblox animation",
+        "lights out nursery",
+        "monster babies",
+        "mimi forge studio"
+      ],
+      "made_for_kids": false,
+      "ready": true,
+      "pin_comment": "What should Pudge eat next? Comment something BIG!"
+    },
+    {
+      "id": "long_which-monster-baby-are-you",
+      "video_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/which-monster-baby-are-you.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/which-monster-baby-are-you-thumbnail.jpg",
+      "title": "WHICH MONSTER BABY ARE YOU? (Roblox quiz)",
+      "description": "5 questions. Pick A, B, C or D and count your letters.\nThe results are at the end. No cheating, Copycat.\n\nPlay Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n0:00 How it works\n0:09 Question 1\n0:19 Question 2\n0:30 Question 3\n0:41 Question 4\n0:51 Question 5\n1:02 Mostly A\n1:10 Mostly B\n1:17 Mostly C\n1:25 Mostly D\n1:32 A bit of everything\n1:40 Which one did you get?\n\n#roblox #robloxanimation #lightsoutnursery #quiz #whichoneareyou",
+      "tags": [
+        "roblox",
+        "roblox animation",
+        "lights out nursery",
+        "monster babies",
+        "mimi forge studio"
+      ],
+      "made_for_kids": false,
+      "ready": true,
+      "pin_comment": "Which baby did you get? Comment it!"
+    },
+    {
+      "id": "long_the-floor-is-lava",
+      "video_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/the-floor-is-lava.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/the-floor-is-lava-thumbnail.jpg",
+      "title": "THE FLOOR IS LAVA: 12 players, 1 winner (Roblox animation)",
+      "description": "12 players. Real lava. One of them has been asleep since minute zero.\n\nPlay Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n0:00 12 players\n0:13 The hat and the cookie\n0:31 Rule 14\n0:47 Rule 15\n1:07 Final three\n1:33 Who should have won?\n\n#roblox #robloxanimation #lightsoutnursery #thefloorislava #funny",
+      "tags": [
+        "roblox",
+        "roblox animation",
+        "lights out nursery",
+        "monster babies",
+        "mimi forge studio"
+      ],
+      "made_for_kids": false,
+      "ready": true,
+      "pin_comment": "Who should have won? Comment a name!"
+    },
+    {
+      "id": "long_if-babies-had-jobs",
+      "video_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/if-babies-had-jobs.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/if-babies-had-jobs-thumbnail.jpg",
+      "title": "IF MONSTER BABIES HAD JOBS (Roblox animation)",
+      "description": "The rent is due, so the babies got jobs.\nNine careers. Honest reviews. One library that no longer exists.\n\nPlay Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n0:00 The rent is due\n0:07 Firefighter\n0:17 Chef\n0:26 Security guard\n0:37 Librarian\n0:46 Mattress tester\n0:55 Carpenter\n1:05 Lighthouse\n1:14 Tour guide\n1:24 Office copier\n1:34 Employee of the year?\n\n#roblox #robloxanimation #lightsoutnursery #jobs #funny",
+      "tags": [
+        "roblox",
+        "roblox animation",
+        "lights out nursery",
+        "monster babies",
+        "mimi forge studio"
+      ],
+      "made_for_kids": false,
+      "ready": true,
+      "pin_comment": "Employee of the year? Vote 1 to 6!"
+    },
+    {
+      "id": "long_nursery-fails",
+      "video_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/nursery-fails.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/nursery-fails-thumbnail.jpg",
+      "title": "NURSERY FAILS: the 9 funniest moments of the night shift (Roblox animation)",
+      "description": "9 fails, 10 monster babies, 2 caretakers who should not have this job.\nWhich one was the funniest? Comment the number!\n\nPlay Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n0:00 Intro\n0:11 #9 The Cookie\n0:40 #8 Don't Look at Bobbin\n1:10 #7 No Running\n1:40 #6 The Hat Show\n2:09 #5 Do Not Tuck Hollow\n2:40 #4 Bedtime\n3:06 #3 Copycat\n3:39 #2 Lights Out\n4:08 #1 3:59 AM\n4:45 Which one was the funniest?\n\n#roblox #robloxanimation #lightsoutnursery #funny #animation",
+      "tags": [
+        "roblox",
+        "roblox animation",
+        "lights out nursery",
+        "monster babies",
+        "mimi forge studio"
+      ],
+      "made_for_kids": false,
+      "ready": true,
+      "pin_comment": "Which fail was the funniest? Comment the number (1-9)"
+    },
+    {
+      "id": "long_cookie-heist",
+      "video_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/cookie-heist.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/cookie-heist-thumbnail.jpg",
+      "title": "THE COOKIE HEIST: 10 babies vs 2 sleeping guards (Roblox animation)",
+      "description": "10 monster babies. 1 cookie jar. 0 self-control.\nThe plan had three steps. Nobody was listening.\n\nPlay Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n0:00 Intro\n0:08 The cookie jar\n0:24 The plan\n0:38 The crew\n0:58 Step 1: Blend in\n1:24 Step 2: The ducks\n1:55 Step 3: Teamwork\n2:25 Opening the jar\n2:39 Who did it?\n3:05 Who was the best thief?\n\n#roblox #robloxanimation #lightsoutnursery #funny #heist",
+      "tags": [
+        "roblox",
+        "roblox animation",
+        "lights out nursery",
+        "monster babies",
+        "mimi forge studio"
+      ],
+      "made_for_kids": false,
+      "ready": true,
+      "pin_comment": "Who was the best thief? Comment a name!"
+    },
+    {
+      "id": "long_pov-who-are-you",
+      "video_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/pov-who-are-you.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/pov-who-are-you-thumbnail.jpg",
+      "title": "POV: nobody will look at you. Guess who you are (Roblox animation)",
+      "description": "You wake up in a nursery. Everyone walks backwards. One man has a bucket on his head.\nThree clues. Can you guess who you are before the end?\n\nPlay Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n0:00 You wake up\n0:12 Clue 1\n0:28 Clue 2\n0:46 Making friends\n1:09 The sign\n1:22 Clue 3\n1:42 Bedtime story\n1:59 The moon\n2:13 The party\n2:32 The answer\n2:51 Which clue gave it away?\n\n#roblox #robloxanimation #lightsoutnursery #pov #funny",
+      "tags": [
+        "roblox",
+        "roblox animation",
+        "lights out nursery",
+        "monster babies",
+        "mimi forge studio"
+      ],
+      "made_for_kids": false,
+      "ready": true,
+      "pin_comment": "Which clue gave it away? 1, 2 or 3?"
+    },
+    {
+      "id": "long_night-1-vs-night-365",
+      "video_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/night-1-vs-night-365.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/night-1-vs-night-365-thumbnail.jpg",
+      "title": "NIGHT 1 vs NIGHT 365 as a monster babysitter (Roblox animation)",
+      "description": "Night 1: 22 seconds. Night 365: he has seen things.\nWatch the counter in the corner.\n\nPlay Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n0:00 Night 1\n0:32 Night 10\n0:59 Night 50\n1:29 Night 100\n1:58 Night 365\n2:29 Which night are you?\n\n#roblox #robloxanimation #lightsoutnursery #funny #babysitter",
+      "tags": [
+        "roblox",
+        "roblox animation",
+        "lights out nursery",
+        "monster babies",
+        "mimi forge studio"
+      ],
+      "made_for_kids": false,
+      "ready": true,
+      "pin_comment": "Which night are you? Comment 1, 10, 50, 100 or 365"
+    },
+    {
+      "id": "long_baby-talent-show",
+      "video_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/baby-talent-show.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/baby-talent-show-thumbnail.jpg",
+      "title": "BABY TALENT SHOW: 6 acts, 3 terrible judges (Roblox animation)",
+      "description": "Six monster babies. One stage. One judge is asleep and one ate the pencils.\n\nPlay Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n0:00 The judges\n0:13 Act 1: Magic\n0:28 Act 2: Juggling\n0:44 Act 3: Opera\n0:59 Act 4: Disappearing\n1:14 Act 5: Dancing\n1:31 Act 6: Staring\n1:53 Who had the best act?\n\n#roblox #robloxanimation #lightsoutnursery #talentshow #funny",
+      "tags": [
+        "roblox",
+        "roblox animation",
+        "lights out nursery",
+        "monster babies",
+        "mimi forge studio"
+      ],
+      "made_for_kids": false,
+      "ready": true,
+      "pin_comment": "Who had the best act? Comment 1 to 6!"
+    },
+    {
+      "id": "long_babies-run-the-nursery",
+      "video_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/babies-run-the-nursery.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/babies-run-the-nursery-thumbnail.jpg",
+      "title": "BABIES RUN THE NURSERY: the adults have rules now (Roblox animation)",
+      "description": "Two caretakers have not slept in 3 weeks. The babies had a meeting.\nFive rules. Zero excuses.\n\nPlay Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n0:00 The meeting\n0:12 Rule 1: No phones\n0:25 Rule 2: Vegetables\n0:43 Rule 3: Bath time\n0:56 Rule 4: No monsters\n1:13 Rule 5: Sleep\n1:32 The morning\n1:45 Which baby would you hire?\n\n#roblox #robloxanimation #lightsoutnursery #funny #cute",
+      "tags": [
+        "roblox",
+        "roblox animation",
+        "lights out nursery",
+        "monster babies",
+        "mimi forge studio"
+      ],
+      "made_for_kids": false,
+      "ready": true,
+      "pin_comment": "Which baby would you hire? Comment a name!"
+    },
+    {
+      "id": "long_monster-baby-dreams",
+      "video_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/monster-baby-dreams.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/monster-baby-dreams-thumbnail.jpg",
+      "title": "WHAT DO MONSTER BABIES DREAM ABOUT? (Roblox animation)",
+      "description": "They are finally asleep. This is what happens inside.\nSeven babies, seven dreams, and one very tired babysitter.\n\nPlay Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n0:00 Finally asleep\n0:09 1: Pudge\n0:20 2: Drip\n0:31 3: Clatter\n0:42 4: Snowball\n0:53 5: Hollow\n1:04 6: Copycat\n1:15 7: Bobbin\n1:27 And me?\n1:44 Which dream was the best?\n\n#roblox #robloxanimation #lightsoutnursery #dreams #cute",
+      "tags": [
+        "roblox",
+        "roblox animation",
+        "lights out nursery",
+        "monster babies",
+        "mimi forge studio"
+      ],
+      "made_for_kids": false,
+      "ready": true,
+      "pin_comment": "Which dream was the best? Comment 1 to 7!"
+    },
+    {
+      "id": "long_nursery-games",
+      "video_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/nursery-games.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/nursery-games-thumbnail.jpg",
+      "title": "NURSERY GAMES: 8 events, zero athletes (Roblox animation)",
+      "description": "Eight events. Ten monster babies. Two commentators who are also the only adults.\n\nPlay Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n0:00 Opening ceremony\n0:13 100 cm sprint\n0:30 High jump\n0:49 Synchronized swimming\n1:09 Weightlifting\n1:28 Staring contest\n1:51 Cookie eating\n2:08 Hide and seek\n2:31 Tug of war\n2:51 The podium\n3:03 Who deserved the gold?\n\n#roblox #robloxanimation #lightsoutnursery #funny #sports",
+      "tags": [
+        "roblox",
+        "roblox animation",
+        "lights out nursery",
+        "monster babies",
+        "mimi forge studio"
+      ],
+      "made_for_kids": false,
+      "ready": true,
+      "pin_comment": "Who deserved the gold? Comment a name!"
+    },
+    {
+      "id": "long_cookie-court",
+      "video_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/cookie-court.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/cookie-court-thumbnail.jpg",
+      "title": "COOKIE COURT: who ate the last cookie? (Roblox animation)",
+      "description": "One empty jar. One suspect. Three useless witnesses.\nAnd a judge nobody can lie to.\n\nPlay Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n0:00 The last cookie\n0:08 The evidence\n0:20 The witnesses\n0:34 Judge Bobbin\n0:47 The verdict\n0:59 Was it fair?\n\n#roblox #robloxanimation #lightsoutnursery #court #funny",
+      "tags": [
+        "roblox",
+        "roblox animation",
+        "lights out nursery",
+        "monster babies",
+        "mimi forge studio"
+      ],
+      "made_for_kids": false,
+      "ready": true,
+      "pin_comment": "Was the sentence FAIR or TOO MUCH?"
+    },
+    {
+      "id": "long_monster-baby-school",
+      "video_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/monster-baby-school.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/monster-baby-school-thumbnail.jpg",
+      "title": "MONSTER BABY SCHOOL: first day, everyone fails (Roblox animation)",
+      "description": "Maths, art, science and one very small exam problem: somebody ate it.\n\nPlay Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n0:00 First day\n0:05 Lesson 1: Maths\n0:14 Lesson 2: Art\n0:23 Lesson 3: Science\n0:32 Exam results\n0:44 Next lesson?\n\n#roblox #robloxanimation #lightsoutnursery #school #funny",
+      "tags": [
+        "roblox",
+        "roblox animation",
+        "lights out nursery",
+        "monster babies",
+        "mimi forge studio"
+      ],
+      "made_for_kids": false,
+      "ready": true,
+      "pin_comment": "What should the next lesson be?"
+    },
+    {
+      "id": "long_new-years-eve",
+      "video_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/new-years-eve-monster-babies.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/new-years-eve-monster-babies-thumbnail.jpg",
+      "title": "NEW YEAR'S EVE with 10 MONSTER BABIES (Roblox animation)",
+      "description": "Ten sleeping babies. Fireworks in ten minutes. One party horn.\nCan we keep all ten asleep until midnight?\n\nPlay Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n0:00 23:50\n0:08 Earmuffs for everyone\n0:21 The party horn\n0:33 Countdown\n0:52 BOOM\n1:09 10 out of 10. On the roof.\n1:23 Your wish for 2027\n\n#roblox #robloxanimation #lightsoutnursery #newyear #fireworks",
+      "tags": [
+        "roblox",
+        "roblox animation",
+        "lights out nursery",
+        "monster babies",
+        "mimi forge studio"
+      ],
+      "made_for_kids": false,
+      "ready": true,
+      "pin_comment": "What is your wish for 2027?"
+    },
+    {
+      "id": "long_nursery-compilation",
+      "video_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/nursery-compilation.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/mimi2456/mimiforge-media/longform-videos/longform/nursery-compilation-thumbnail.jpg",
+      "title": "10 MONSTER BABIES vs 2 BABYSITTERS: 25 minute compilation (Roblox animation)",
+      "description": "Ten funny videos from the nursery in one. No talking, just chaos.\n\nPlay Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n0:00 Nursery fails\n4:45 What babies do at night\n6:28 The floor is lava\n8:01 The cookie heist\n11:07 POV: who are you?\n13:58 Night 1 vs Night 365\n16:27 Babies run the nursery\n18:13 Baby talent show\n20:06 Monster baby dreams\n21:50 Nursery games\n24:53 Which video was the best?\n\n#roblox #robloxanimation #lightsoutnursery #compilation #funny",
+      "tags": [
+        "roblox",
+        "roblox animation",
+        "lights out nursery",
+        "monster babies",
+        "mimi forge studio"
+      ],
+      "made_for_kids": false,
+      "ready": true,
+      "pin_comment": "Which video was the best?"
+    }
+  ]
 }

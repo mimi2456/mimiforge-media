@@ -3,12 +3,12 @@
     python tools/add_longform.py <name> <video.mp4> <thumbnail.jpg> <text.txt> --ok "<Matěj's words>"
         [--tags "a,b,c"]                  extra YouTube tags
         [--publish-at 2027-02-14T15:00]   only for a video that belongs to one date (Prague time)
-        [--not-for-kids]                  only for a video that is NOT made for kids (default: made for kids)
+        [--for-kids]                      only for a video that IS made for kids (default: not made for kids)
         [--first]                         put it at the front of the queue instead of the end
         [--dry]                           show the entry, change nothing
 
 text.txt has these parts, each under its own heading line: TITLE, DESCRIPTION, and PINNED COMMENT.
-PINNED COMMENT is only for --not-for-kids: YouTube turns comments off on videos made for kids.
+Leave PINNED COMMENT out with --for-kids: YouTube turns comments off on videos made for kids.
 The script copies the files to clips/longform/, adds the entry, commits, pushes main and checks the links.
 It posts nothing: the daily task "daily-shorts-buffer" (about 20:17) puts it in the next free long-form slot.
 """
@@ -46,8 +46,8 @@ def git(*a):
 args = sys.argv[1:]
 dry = "--dry" in args
 first = "--first" in args
-kids = "--not-for-kids" not in args
-args = [a for a in args if a not in ("--dry", "--first", "--not-for-kids")]
+kids = "--for-kids" in args
+args = [a for a in args if a not in ("--dry", "--first", "--for-kids")]
 ok, tags, publish_at = take("--ok"), take("--tags", ""), take("--publish-at")
 if len(args) != 4:
     sys.exit(__doc__)
