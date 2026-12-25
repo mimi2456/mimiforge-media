@@ -70,7 +70,7 @@ if not desc or len(desc.encode()) > 5000 or "<" in title + desc or ">" in title 
     bad.append("description must be 1-5000 bytes; no < or > in title or description")
 if not kids and not pin:
     bad.append("PINNED COMMENT is missing")
-if kids and re.search(r"\bcomment", title + " " + desc, re.I):
+if kids and re.search(r"\bcomments?\b", title + " " + desc, re.I):
     bad.append("don't ask for comments: they are off on videos made for kids")
 if "16+" in title + desc + pin:
     bad.append("never mention 16+")
