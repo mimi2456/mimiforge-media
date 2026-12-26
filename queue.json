@@ -1,1152 +1,1166 @@
 {
-  "_readme": "Upload queue for the daily Shorts task (daily-shorts-buffer). Order = posting order. YouTube + TikTok go out through Zernio, Instagram through Buffer with the TikTok caption. Optional \"platforms\" limits a video to those platforms (EP01-EP03: Instagram only, never upload them to YouTube or TikTok again). Done = Zernio has a post with external_id = id (or an older post is on the channel / in Shorts/youtube_uploads.json); Instagram: Buffer has a post whose text starts with the caption's first line. ready:false = file not pushed yet, skip it.",
-  "videos": [
-    {
-      "id": "ep01_bobbin",
-      "kind": "animation",
-      "file": "clips/animations/ep01_bobbin.mp4",
-      "platforms": [
-        "instagram"
-      ],
-      "youtube": {
-        "title": "You can NEVER look at Bobbin (Roblox animation)",
-        "description": ""
-      },
-      "tiktok": {
-        "caption": "In this nursery, you can never look at Bobbin. How long did YOU last? 👀\n\n#roblox #robloxanimation #blender #lightsoutnursery #horror"
-      },
-      "pin_comment": "How long did YOU last? 👇",
-      "ready": true,
-      "note": "Instagram only: already on YouTube (CDaUbBCsBHM) and TikTok since 18-20 Dec 2026."
-    },
-    {
-      "id": "ep02_clatter",
-      "kind": "animation",
-      "file": "clips/animations/ep02_clatter.mp4",
-      "platforms": [
-        "instagram"
-      ],
-      "youtube": {
-        "title": "In this nursery, you're NOT allowed to run (Roblox animation) #roblox #robloxjumpscare #robloxgames",
-        "description": ""
-      },
-      "tiktok": {
-        "caption": "One victory run ruined EVERYTHING. Who would you put next to Copycat?\n\n#roblox #robloxanimation #blender #lightsoutnursery #funny"
-      },
-      "pin_comment": "Who would you put next to Copycat? 👇",
-      "ready": true,
-      "note": "Instagram only: already on YouTube (7QsMDjGXl34) and TikTok since 18-20 Dec 2026."
-    },
-    {
-      "id": "ep03_hollow",
-      "kind": "animation",
-      "file": "clips/animations/ep03_hollow.mp4",
-      "platforms": [
-        "instagram"
-      ],
-      "youtube": {
-        "title": "NEVER tuck in Hollow (Roblox animation) #roblox #robloxjumpscare #newgameinroblox #robloxgames",
-        "description": ""
-      },
-      "tiktok": {
-        "caption": "Never tuck in Hollow. Which hint would YOU trust?\n\n#roblox #robloxanimation #blender #lightsoutnursery #creepy"
-      },
-      "pin_comment": "Which hint would YOU trust? 👇",
-      "ready": true,
-      "note": "Instagram only: already on YouTube (9K4YVTJKo2E) and TikTok since 18-20 Dec 2026."
-    },
-    {
-      "id": "ep04_wisp",
-      "kind": "animation",
-      "file": "clips/animations/ep04_wisp.mp4",
-      "youtube": {
-        "title": "In this nursery, the lights NEVER go out (Roblox animation)",
-        "description": "Did YOURS go dark on night one?\n\n▶ Play Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n#roblox #robloxanimation #blender #lightsoutnursery #creepy"
-      },
-      "tiktok": {
-        "caption": "In this nursery, the lights never go out. Did YOURS go dark on night one?\n\n#roblox #robloxanimation #blender #lightsoutnursery #creepy"
-      },
-      "pin_comment": "Did you relight it in time on your first night? 👇",
-      "ready": true,
-      "note": "YouTube: video snXi3Uz-068 was uploaded through Windsor on 19 Dec and publishes 22 Dec 19:30 (in Shorts/youtube_uploads.json): never upload it again."
-    },
-    {
-      "id": "ep05_mossy",
-      "kind": "animation",
-      "file": "clips/animations/ep05_mossy.mp4",
-      "youtube": {
-        "title": "In this nursery, it's NEVER allowed to get quiet (Roblox animation)",
-        "description": "What would YOU play for Mossy?\n\n▶ Play Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n#roblox #robloxanimation #blender #lightsoutnursery #funny"
-      },
-      "tiktok": {
-        "caption": "In this nursery, it's never allowed to get quiet. What would YOU play for Mossy?\n\n#roblox #robloxanimation #blender #lightsoutnursery #funny"
-      },
-      "pin_comment": "What song would you wind the music box to? 🎵👇",
-      "ready": true
-    },
-    {
-      "id": "ep06_drip",
-      "kind": "animation",
-      "file": "clips/animations/ep06_drip.mp4",
-      "youtube": {
-        "title": "Drip's blanket goes COLD every 40 seconds (Roblox animation)",
-        "description": "How many trips would YOU make?\n\n▶ Play Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n#roblox #robloxanimation #blender #lightsoutnursery #funny"
-      },
-      "tiktok": {
-        "caption": "Drip's blanket goes cold every 40 seconds. How many trips would YOU make?\n\n#roblox #robloxanimation #blender #lightsoutnursery #funny"
-      },
-      "pin_comment": "How many hearth trips before you'd quit? 🔥👇",
-      "ready": true
-    },
-    {
-      "id": "ep07_copycat",
-      "kind": "animation",
-      "file": "clips/animations/ep07_copycat.mp4",
-      "youtube": {
-        "title": "Copycat's rule changes EVERY night (Roblox animation)",
-        "description": "Who would YOU put next to it?\n\n▶ Play Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n#roblox #robloxanimation #blender #lightsoutnursery #creepy"
-      },
-      "tiktok": {
-        "caption": "Copycat's rule changes every night. Who would YOU put next to it?\n\n#roblox #robloxanimation #blender #lightsoutnursery #creepy"
-      },
-      "pin_comment": "Which neighbor would you give Copycat? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep08_pudge_nibs",
-      "kind": "animation",
-      "file": "clips/animations/ep08_pudge_nibs.mp4",
-      "youtube": {
-        "title": "Two hungry babies. ONE cookie. 8 seconds. (Roblox animation)",
-        "description": "Who would YOU feed first?\n\n▶ Play Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n#roblox #robloxanimation #blender #lightsoutnursery #funny"
-      },
-      "tiktok": {
-        "caption": "Two hungry babies, one cookie, 8 seconds. Who would YOU feed first?\n\n#roblox #robloxanimation #blender #lightsoutnursery #funny"
-      },
-      "pin_comment": "Pudge or Nibs: who gets the cookie? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep09_clatter_piano",
-      "kind": "animation",
-      "file": "clips/animations/ep09_clatter_piano.mp4",
-      "youtube": {
-        "title": "NEVER smash the piano near Clatter (Roblox animation)",
-        "description": "Can YOU play the moon's lullaby?\n\n▶ Play Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n#roblox #robloxanimation #blender #lightsoutnursery #piano"
-      },
-      "tiktok": {
-        "caption": "Never smash the piano near Clatter. Can YOU play the moon's lullaby?\n\n#roblox #robloxanimation #blender #lightsoutnursery #piano"
-      },
-      "pin_comment": "G E C E G C. Can you play the moon's lullaby? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep10_snowball",
-      "kind": "animation",
-      "file": "clips/animations/ep10_snowball.mp4",
-      "youtube": {
-        "title": "The EASIEST baby is the one you forget (Roblox animation)",
-        "description": "Which one do YOU always forget?\n\n▶ Play Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n#roblox #robloxanimation #blender #lightsoutnursery #relatable"
-      },
-      "tiktok": {
-        "caption": "The easiest baby is the one you forget. Which one do YOU always forget?\n\n#roblox #robloxanimation #blender #lightsoutnursery #relatable"
-      },
-      "pin_comment": "Which baby do you always forget? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep11_bobbin_nightmare",
-      "kind": "animation",
-      "file": "clips/animations/ep11_bobbin_nightmare.mp4",
-      "youtube": {
-        "title": "8 seconds to save Bobbin. 3 seconds to look. (Roblox animation)",
-        "description": "Could YOU do it?\n\n▶ Play Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n#roblox #robloxanimation #blender #lightsoutnursery #creepy"
-      },
-      "tiktok": {
-        "caption": "8 seconds to save Bobbin, 3 seconds to look. Could YOU do it?\n\n#roblox #robloxanimation #blender #lightsoutnursery #creepy"
-      },
-      "pin_comment": "Could you shoo the shadows without staring? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep12_sanity",
-      "kind": "animation",
-      "file": "clips/animations/ep12_sanity.mp4",
-      "youtube": {
-        "title": "If you hear WHISPERS in this nursery, count the babies (Roblox animation)",
-        "description": "Have YOU heard them?\n\n▶ Play Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n#roblox #robloxanimation #blender #lightsoutnursery #creepy"
-      },
-      "tiktok": {
-        "caption": "If you hear whispers in this nursery, count the babies. Have YOU heard them?\n\n#roblox #robloxanimation #blender #lightsoutnursery #creepy"
-      },
-      "pin_comment": "Have you ever heard the whispers? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep13_night_clock",
-      "kind": "animation",
-      "file": "clips/animations/ep13_night_clock.mp4",
-      "youtube": {
-        "title": "In this nursery, the night goes FASTER if you do nothing (Roblox animation)",
-        "description": "Who's worse: me or my coworker?\n\n▶ Play Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n#roblox #robloxanimation #blender #lightsoutnursery #funny"
-      },
-      "tiktok": {
-        "caption": "In this nursery, the night goes faster if you do nothing. Who's worse: me or my coworker?\n\n#roblox #robloxanimation #blender #lightsoutnursery #funny"
-      },
-      "pin_comment": "Who's worse at this job: me or my coworker? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep14_hollow_leave",
-      "kind": "animation",
-      "file": "clips/animations/ep14_hollow_leave.mp4",
-      "youtube": {
-        "title": "The only way to calm Hollow is to LEAVE (Roblox animation)",
-        "description": "Who do you help first?\n\n▶ Play Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n#roblox #robloxanimation #blender #lightsoutnursery #funny"
-      },
-      "tiktok": {
-        "caption": "One baby needs you close. One needs you gone. Who do you help first?\n\n#roblox #robloxanimation #blender #lightsoutnursery #funny"
-      },
-      "pin_comment": "Who would you help first: Pudge or Hollow? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep28_toys_awake",
-      "kind": "animation",
-      "file": "clips/animations/ep28_toys_awake.mp4",
-      "youtube": {
-        "title": "One of these toys is AWAKE (Roblox animation)",
-        "description": "Which one did you pick?\n\n▶ Play Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n#roblox #robloxanimation #blender #lightsoutnursery #creepy"
-      },
-      "tiktok": {
-        "caption": "Four toys. One is awake. Which one did you pick?\n\n#roblox #robloxanimation #blender #lightsoutnursery #creepy"
-      },
-      "pin_comment": "Which one did you pick? Teddy, blocks, spool or cat? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep26_hollow_follows",
-      "kind": "animation",
-      "file": "clips/animations/ep26_hollow_follows.mp4",
-      "youtube": {
-        "title": "Leave Hollow alone and it FOLLOWS you (Roblox animation)",
-        "description": "Which baby follows you?\n\n▶ Play Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n#roblox #robloxanimation #blender #lightsoutnursery #creepy"
-      },
-      "tiktok": {
-        "caption": "I left Hollow alone for two nights. Now it won't leave me. Which baby follows you?\n\n#roblox #robloxanimation #blender #lightsoutnursery #creepy"
-      },
-      "pin_comment": "Which baby would you want to follow you forever? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep22_door_vote",
-      "kind": "animation",
-      "file": "clips/animations/ep22_door_vote.mp4",
-      "youtube": {
-        "title": "You can't LEAVE this nursery without a vote (Roblox animation)",
-        "description": "Would you vote yes or no?\n\n▶ Play Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n#roblox #robloxanimation #blender #lightsoutnursery #funny"
-      },
-      "tiktok": {
-        "caption": "You need a vote to go home. Would you vote yes or no?\n\n#roblox #robloxanimation #blender #lightsoutnursery #funny"
-      },
-      "pin_comment": "Go home or stay one more night? Vote here: YES or NO? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep21_who_first",
-      "kind": "animation",
-      "file": "clips/animations/ep21_who_first.mp4",
-      "youtube": {
-        "title": "Who wakes up FIRST? You have 3 seconds. (Roblox animation)",
-        "description": "Who wakes up first?\n\n▶ Play Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n#roblox #robloxanimation #blender #lightsoutnursery #puzzle"
-      },
-      "tiktok": {
-        "caption": "Three rules just broke. Who wakes up first?\n\n#roblox #robloxanimation #blender #lightsoutnursery #puzzle"
-      },
-      "pin_comment": "Did you get it right? No cheating. Who did you pick? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep30_hurry",
-      "kind": "animation",
-      "file": "clips/animations/ep30_hurry.mp4",
-      "youtube": {
-        "title": "HURRY. But never run.",
-        "description": "Run or walk?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #funny"
-      },
-      "tiktok": {
-        "caption": "Mossy needs you fast. Clatter needs you slow. Run or walk?\n\n#roblox #robloxanimation #blender #lightsoutnursery #funny"
-      },
-      "pin_comment": "Be honest: run or walk? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep23_ghost",
-      "kind": "animation",
-      "file": "clips/animations/ep23_ghost.mp4",
-      "youtube": {
-        "title": "My coworker brings a GHOST to work",
-        "description": "Which baby would you bring to work?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #wholesome"
-      },
-      "tiktok": {
-        "caption": "Somebody here is scared of the dark. Which baby would you bring to work?\n\n#roblox #robloxanimation #blender #lightsoutnursery #wholesome"
-      },
-      "pin_comment": "Which baby would you want following you at night? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep27_skip_night",
-      "kind": "animation",
-      "file": "clips/animations/ep27_skip_night.mp4",
-      "youtube": {
-        "title": "He found a way to SKIP the night",
-        "description": "Would you do it?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #funny"
-      },
-      "tiktok": {
-        "caption": "One heart to skip a whole night. Would you do it?\n\n#roblox #robloxanimation #blender #lightsoutnursery #funny"
-      },
-      "pin_comment": "One heart to skip the night. Deal or no deal? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep16_five_rules",
-      "kind": "animation",
-      "file": "clips/animations/ep16_five_rules.mp4",
-      "youtube": {
-        "title": "5 rules. Break ONE and they wake up.",
-        "description": "Which would you break first?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #creepy"
-      },
-      "tiktok": {
-        "caption": "Five rules. My coworker broke four in ten seconds. Which would you break first?\n\n#roblox #robloxanimation #blender #lightsoutnursery #creepy"
-      },
-      "pin_comment": "Which rule would YOU break first? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep24_two_seconds",
-      "kind": "animation",
-      "file": "clips/animations/ep24_two_seconds.mp4",
-      "youtube": {
-        "title": "When its eyes light up, you have TWO seconds",
-        "description": "What's the fastest save you've ever made?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #funny"
-      },
-      "tiktok": {
-        "caption": "Eyes on. Two seconds. What's the fastest save you've ever made?\n\n#roblox #robloxanimation #blender #lightsoutnursery #funny"
-      },
-      "pin_comment": "What's the closest save you've ever made? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep46_wrong_baby",
-      "kind": "animation",
-      "file": "clips/animations/ep46_wrong_baby.mp4",
-      "youtube": {
-        "title": "The nightmares picked the WRONG baby",
-        "description": "Who needs saving?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #overpowered"
-      },
-      "tiktok": {
-        "caption": "Five shadows against one Hollow. Who needs saving?\n\n#roblox #robloxanimation #blender #lightsoutnursery #overpowered"
-      },
-      "pin_comment": "Who wins: five nightmares or one Hollow? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep25_four_crates",
-      "kind": "animation",
-      "file": "clips/animations/ep25_four_crates.mp4",
-      "youtube": {
-        "title": "I work ALONE tonight. Four crates came.",
-        "description": "What's in the last one?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #creepy"
-      },
-      "tiktok": {
-        "caption": "One caretaker means three crates. Four came. What's in the last one?\n\n#roblox #robloxanimation #blender #lightsoutnursery #creepy"
-      },
-      "pin_comment": "Which baby did you think was in the fourth crate? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep18_seventh_firefly",
-      "kind": "animation",
-      "file": "clips/animations/ep18_seventh_firefly.mp4",
-      "youtube": {
-        "title": "Never catch the SEVENTH firefly",
-        "description": "Would you have caught the seventh?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #creepy"
-      },
-      "tiktok": {
-        "caption": "Six fireflies go in the jar. Would you have caught the seventh?\n\n#roblox #robloxanimation #blender #lightsoutnursery #creepy"
-      },
-      "pin_comment": "Would you have caught number seven? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep38_june",
-      "kind": "animation",
-      "file": "clips/animations/ep38_june.mp4",
-      "youtube": {
-        "title": "I only see her for TWENTY seconds a day",
-        "description": "What would you say?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #crush"
-      },
-      "tiktok": {
-        "caption": "He gets twenty seconds with her. What would you say?\n\n#roblox #robloxanimation #blender #lightsoutnursery #crush"
-      },
-      "pin_comment": "You have 20 seconds with your crush. What do you say? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep15_never_chase",
-      "kind": "animation",
-      "file": "clips/animations/ep15_never_chase.mp4",
-      "youtube": {
-        "title": "NEVER chase a loose baby",
-        "description": "How many have you had awake at once?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #funny"
-      },
-      "tiktok": {
-        "caption": "Never chase a loose baby. How many have you had awake at once?\n\n#roblox #robloxanimation #blender #lightsoutnursery #funny"
-      },
-      "pin_comment": "What's the most babies you've had loose at once? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep20_grows",
-      "kind": "animation",
-      "file": "clips/animations/ep20_grows.mp4",
-      "youtube": {
-        "title": "This baby GROWS when it wakes up",
-        "description": "Which baby would scare you most?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #creepy"
-      },
-      "tiktok": {
-        "caption": "They get bigger when they wake up. Which baby would scare you most?\n\n#roblox #robloxanimation #blender #lightsoutnursery #creepy"
-      },
-      "pin_comment": "Which baby would scare you most at full size? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep39_nana",
-      "kind": "animation",
-      "file": "clips/animations/ep39_nana.mp4",
-      "youtube": {
-        "title": "The STRONGEST caretaker is 84 years old",
-        "description": "Who could beat her?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #overpowered"
-      },
-      "tiktok": {
-        "caption": "She took off her glasses. That was it. Who could beat her?\n\n#roblox #robloxanimation #blender #lightsoutnursery #overpowered"
-      },
-      "pin_comment": "How many nights could you last against Nana's record? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep64_same_monster",
-      "kind": "animation",
-      "file": "clips/animations/ep64_same_monster.mp4",
-      "youtube": {
-        "title": "The babies all draw the same MONSTER",
-        "description": "Did you see it before I did?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #creepy"
-      },
-      "tiktok": {
-        "caption": "Ten drawings. One monster. It comes every night. Did you see it before I did?\n\n#roblox #robloxanimation #lightsoutnursery #creepy"
-      },
-      "pin_comment": "When did you know who the monster was? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep72_sold_coworker",
-      "kind": "animation",
-      "file": "clips/animations/ep72_sold_coworker.mp4",
-      "youtube": {
-        "title": "The babies SOLD my coworker",
-        "description": "How many cookies would you pay?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #funny"
-      },
-      "tiktok": {
-        "caption": "\"Used. A little tired. Comes with a hat.\" How many cookies would you pay?\nSend this to the coworker you'd sell for three cookies.\n\n#roblox #robloxanimation #lightsoutnursery #funny"
-      },
-      "pin_comment": "How many cookies would you pay for him? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep40_cookie",
-      "kind": "animation",
-      "file": "clips/animations/ep40_cookie.mp4",
-      "youtube": {
-        "title": "WHO ate the midnight cookie?",
-        "description": "Did you catch it before he did?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #mystery"
-      },
-      "tiktok": {
-        "caption": "Five suspects. One cookie. Did you catch it before he did?\nSend this to the friend who ate the last cookie.\n\n#roblox #robloxanimation #lightsoutnursery #mystery"
-      },
-      "pin_comment": "Who did you suspect first? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep45_only_three",
-      "kind": "animation",
-      "file": "clips/animations/ep45_only_three.mp4",
-      "youtube": {
-        "title": "Only THREE can come home. I have four.",
-        "description": "Who stays behind?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #wholesome"
-      },
-      "tiktok": {
-        "caption": "Four babies. Three places. Who stays behind?\n\n#roblox #robloxanimation #lightsoutnursery #wholesome"
-      },
-      "pin_comment": "Which three would you take home? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep56_eleven_times",
-      "kind": "animation",
-      "file": "clips/animations/ep56_eleven_times.mp4",
-      "youtube": {
-        "title": "This baby was returned ELEVEN times",
-        "description": "Would you have sent it back?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #emotional"
-      },
-      "tiktok": {
-        "caption": "Reason: too loud. Then one night it was quiet. Would you have sent it back?\nSend this to your loudest friend.\n\n#roblox #robloxanimation #lightsoutnursery #emotional"
-      },
-      "pin_comment": "What's one thing people always tell you you're \"too much\" of? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep58_sandman",
-      "kind": "animation",
-      "file": "clips/animations/ep58_sandman.mp4",
-      "youtube": {
-        "title": "The SANDMAN called in sick",
-        "description": "Why are you still awake?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #funny"
-      },
-      "tiktok": {
-        "caption": "One grain per person. He heard \"one crane.\" Why are you still awake?\nSend this to someone who's still on their phone at 3 AM.\n\n#roblox #robloxanimation #lightsoutnursery #funny"
-      },
-      "pin_comment": "What time is it where you are, and why are you still awake? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep35_midnight",
-      "kind": "animation",
-      "file": "clips/animations/ep35_midnight.mp4",
-      "youtube": {
-        "title": "NEVER hold a baby at midnight",
-        "description": "What do you do at midnight?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #funny"
-      },
-      "tiktok": {
-        "caption": "Two arms. One baby. One cookie. What do you do at midnight?\n\n#roblox #robloxanimation #lightsoutnursery #funny"
-      },
-      "pin_comment": "Eight seconds, no free hands. What do you do? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep54_strike",
-      "kind": "animation",
-      "file": "clips/animations/ep54_strike.mp4",
-      "youtube": {
-        "title": "The babies went on STRIKE",
-        "description": "What would be on your sign?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #funny"
-      },
-      "tiktok": {
-        "caption": "Nine demands. My coworker lost all of them. What would be on your sign?\nSend this to someone who needs a break.\n\n#roblox #robloxanimation #lightsoutnursery #funny"
-      },
-      "pin_comment": "You're on strike. What does your sign say? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep70_bobbin_sees_you",
-      "kind": "animation",
-      "file": "clips/animations/ep70_bobbin_sees_you.mp4",
-      "youtube": {
-        "title": "This baby can see YOU right now",
-        "description": "Did you look away?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #bedtime"
-      },
-      "tiktok": {
-        "caption": "It won't fall asleep while you're watching. Did you look away?\n\n#roblox #robloxanimation #lightsoutnursery #bedtime"
-      },
-      "pin_comment": "Be honest: did you look away? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep52_reviews",
-      "kind": "animation",
-      "file": "clips/animations/ep52_reviews.mp4",
-      "youtube": {
-        "title": "The babies leave REVIEWS and mine are bad",
-        "description": "What would your baby write about you?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #funny"
-      },
-      "tiktok": {
-        "caption": "One star: \"He walks.\" What would your baby write about you?\n\n#roblox #robloxanimation #lightsoutnursery #funny"
-      },
-      "pin_comment": "What would your one-star review say? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep42_aura",
-      "kind": "animation",
-      "file": "clips/animations/ep42_aura.mp4",
-      "youtube": {
-        "title": "This baby has more AURA than you",
-        "description": "How much aura is that?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #aura"
-      },
-      "tiktok": {
-        "caption": "It opened ONE eye. How much aura is that?\nSend this to someone with negative aura.\n\n#roblox #robloxanimation #lightsoutnursery #aura"
-      },
-      "pin_comment": "Be honest: how much aura do you have? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep31_night_50",
-      "kind": "animation",
-      "file": "clips/animations/ep31_night_50.mp4",
-      "youtube": {
-        "title": "On night 50, a SECRET baby arrives",
-        "description": "How long did you wait?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #funny"
-      },
-      "tiktok": {
-        "caption": "I waited fifty nights for the secret baby. How long did you wait?\n\n#roblox #robloxanimation #lightsoutnursery #funny"
-      },
-      "pin_comment": "Have you met the secret baby? What night was it? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep78_tomorrow",
-      "kind": "animation",
-      "file": "clips/animations/ep78_tomorrow.mp4",
-      "youtube": {
-        "title": "This baby monitor shows TOMORROW",
-        "description": "Would you want to see it?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #future"
-      },
-      "tiktok": {
-        "caption": "Tomorrow, every crib is empty. Would you want to see it?\n\n#roblox #robloxanimation #lightsoutnursery #future"
-      },
-      "pin_comment": "Would you want to see tomorrow? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep71_hide_and_seek",
-      "kind": "animation",
-      "file": "clips/animations/ep71_hide_and_seek.mp4",
-      "youtube": {
-        "title": "We've been playing hide and seek since OCTOBER",
-        "description": "When did you see it?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #hideandseek"
-      },
-      "tiktok": {
-        "caption": "One player left. Nobody can find Hollow. When did you see it?\nSend this to the friend who always wins hide and seek.\n\n#roblox #robloxanimation #lightsoutnursery #hideandseek"
-      },
-      "pin_comment": "When did you spot Hollow for the first time? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep36_three_hearts",
-      "kind": "animation",
-      "file": "clips/animations/ep36_three_hearts.mp4",
-      "youtube": {
-        "title": "3 hearts gone. The BALLOON is coming.",
-        "description": "How did you lose yours?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #funny"
-      },
-      "tiktok": {
-        "caption": "We lost all three hearts in the dumbest way. How did you lose yours?\n\n#roblox #robloxanimation #lightsoutnursery #funny"
-      },
-      "pin_comment": "How did you lose your last heart? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep44_preston",
-      "kind": "animation",
-      "file": "clips/animations/ep44_preston.mp4",
-      "youtube": {
-        "title": "The new guy BOUGHT everything. Except one thing.",
-        "description": "What can't he buy?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #lifelesson"
-      },
-      "tiktok": {
-        "caption": "He can buy the whole room. What can't he buy?\nSend this to the friend who buys everything.\n\n#roblox #robloxanimation #lightsoutnursery #lifelesson"
-      },
-      "pin_comment": "What is one thing coins should never buy? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep63_never_count",
-      "kind": "animation",
-      "file": "clips/animations/ep63_never_count.mp4",
-      "youtube": {
-        "title": "NEVER count the babies in this nursery",
-        "description": "How far did you get?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #sleep"
-      },
-      "tiktok": {
-        "caption": "Nobody has ever made it to ten. How far did you get?\n\n#roblox #robloxanimation #lightsoutnursery #sleep"
-      },
-      "pin_comment": "How far did you get before you got sleepy? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep55_three_am",
-      "kind": "animation",
-      "file": "clips/animations/ep55_three_am.mp4",
-      "youtube": {
-        "title": "NOBODY remembers what happens at 3 AM",
-        "description": "Would you watch the tape?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #mystery"
-      },
-      "tiktok": {
-        "caption": "I wrote myself a note. I wrote back. Would you watch the tape?\nSend this to someone who forgets everything.\n\n#roblox #robloxanimation #lightsoutnursery #mystery"
-      },
-      "pin_comment": "Would you rather remember it, or play it for the first time again? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep47_june2",
-      "kind": "animation",
-      "file": "clips/animations/ep47_june2.mp4",
-      "youtube": {
-        "title": "She has NEVER seen them asleep",
-        "description": "Who do they wait for?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #lovestory"
-      },
-      "tiktok": {
-        "caption": "He only knows them at night. She only knows them by day. Who do they wait for?\n\n#roblox #robloxanimation #lightsoutnursery #lovestory"
-      },
-      "pin_comment": "Which baby do you think waits at the door the longest? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep33_moonlit",
-      "kind": "animation",
-      "file": "clips/animations/ep33_moonlit.mp4",
-      "youtube": {
-        "title": "72 nights for ONE glowing baby",
-        "description": "Do you have a Moonlit baby?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #funny"
-      },
-      "tiktok": {
-        "caption": "I tried 24 times. He tried once. Do you have a Moonlit baby?\n\n#roblox #robloxanimation #lightsoutnursery #funny"
-      },
-      "pin_comment": "Do you have a Moonlit one yet? Which baby? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep75_trial",
-      "kind": "animation",
-      "file": "clips/animations/ep75_trial.mp4",
-      "youtube": {
-        "title": "The babies put me on TRIAL",
-        "description": "Guilty or not guilty?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #court"
-      },
-      "tiktok": {
-        "caption": "The crime: \"Just one more minute.\" It was forty-one. Guilty or not guilty?\n\n#roblox #robloxanimation #lightsoutnursery #court"
-      },
-      "pin_comment": "Guilty or not guilty? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep61_snowball",
-      "kind": "animation",
-      "file": "clips/animations/ep61_snowball.mp4",
-      "youtube": {
-        "title": "NEVER wake up Snowball",
-        "description": "Are you sure you're awake?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #plottwist"
-      },
-      "tiktok": {
-        "caption": "I looked into its dream. Somebody waved back. Are you sure you're awake?\n\n#roblox #robloxanimation #lightsoutnursery #plottwist"
-      },
-      "pin_comment": "Be honest: what was the last dream you remember? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep34_hat",
-      "kind": "animation",
-      "file": "clips/animations/ep34_hat.mp4",
-      "youtube": {
-        "title": "Someone knits TINY hats at 3 AM",
-        "description": "Who do you think it is?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #wholesome"
-      },
-      "tiktok": {
-        "caption": "Somebody here knits at 3 AM. Who do you think it is?\n\n#roblox #robloxanimation #lightsoutnursery #wholesome"
-      },
-      "pin_comment": "Which baby should get the next hat? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep73_never_asleep",
-      "kind": "animation",
-      "file": "clips/animations/ep73_never_asleep.mp4",
-      "youtube": {
-        "title": "He snores on the job EVERY night. Then I found out why.",
-        "description": "Who snores in your house?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #coworker"
-      },
-      "tiktok": {
-        "caption": "I reported him. Then nobody slept. Who snores in your house?\nSend this to someone who snores.\n\n#roblox #robloxanimation #lightsoutnursery #coworker"
-      },
-      "pin_comment": "Who's the loudest snorer in your house? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep67_the_moon",
-      "kind": "animation",
-      "file": "clips/animations/ep67_the_moon.mp4",
-      "youtube": {
-        "title": "Once a month we babysit the MOON",
-        "description": "Is there a moon outside your window tonight?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #moon"
-      },
-      "tiktok": {
-        "caption": "That's why some nights there isn't one. Is there a moon outside your window tonight?\n\n#roblox #robloxanimation #lightsoutnursery #moon"
-      },
-      "pin_comment": "Go look. Is there a moon tonight? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep51_monitor",
-      "kind": "animation",
-      "file": "clips/animations/ep51_monitor.mp4",
-      "youtube": {
-        "title": "She heard EVERYTHING I told the baby",
-        "description": "Would you ever come back?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #crush"
-      },
-      "tiktok": {
-        "caption": "Three weeks of secrets. One green light. Would you ever come back?\nSend this to someone who can't talk to their crush.\n\n#roblox #robloxanimation #lightsoutnursery #crush"
-      },
-      "pin_comment": "What's the worst thing your crush could have heard? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep29_wrong_hints",
-      "kind": "animation",
-      "file": "clips/animations/ep29_wrong_hints.mp4",
-      "youtube": {
-        "title": "He read every hint WRONG",
-        "description": "Which one would you mess up?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #funny"
-      },
-      "tiktok": {
-        "caption": "Every baby has a hint. He got all of them wrong. Which one would you mess up?\nSend this to the friend who never reads the instructions.\n\n#roblox #robloxanimation #lightsoutnursery #funny"
-      },
-      "pin_comment": "Which baby would YOU get wrong first? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep57_interview",
-      "kind": "animation",
-      "file": "clips/animations/ep57_interview.mp4",
-      "youtube": {
-        "title": "The babies do the job INTERVIEW here",
-        "description": "Would the babies hire you?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #wholesome"
-      },
-      "tiktok": {
-        "caption": "Three diplomas. Rejected. Would the babies hire you?\n\n#roblox #robloxanimation #lightsoutnursery #wholesome"
-      },
-      "pin_comment": "Which baby would you want to be interviewed by? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep48_photo",
-      "kind": "animation",
-      "file": "clips/animations/ep48_photo.mp4",
-      "youtube": {
-        "title": "My coworker's photo hangs BACKWARDS",
-        "description": "What is he hiding?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #plottwist"
-      },
-      "tiktok": {
-        "caption": "He turns it around every night. What is he hiding?\n\n#roblox #robloxanimation #lightsoutnursery #plottwist"
-      },
-      "pin_comment": "Did you guess who was in the photo? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep77_shadows",
-      "kind": "animation",
-      "file": "clips/animations/ep77_shadows.mp4",
-      "youtube": {
-        "title": "The babies sleep. Their SHADOWS don't.",
-        "description": "Whose is it?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #shadow"
-      },
-      "tiktok": {
-        "caption": "Ten babies. One shadow too many. Whose is it?\n\n#roblox #robloxanimation #lightsoutnursery #shadow"
-      },
-      "pin_comment": "What does your shadow do at night? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep41_copycat",
-      "kind": "animation",
-      "file": "clips/animations/ep41_copycat.mp4",
-      "youtube": {
-        "title": "Who IS Copycat, really?",
-        "description": "What happens when nobody is there?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #wholesome"
-      },
-      "tiktok": {
-        "caption": "It copies everyone. What happens when nobody is there?\n\n#roblox #robloxanimation #lightsoutnursery #wholesome"
-      },
-      "pin_comment": "Which baby would you copy? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep43_secret_rule",
-      "kind": "animation",
-      "file": "clips/animations/ep43_secret_rule.mp4",
-      "youtube": {
-        "title": "My coworker has a SECRET rule too",
-        "description": "What's yours?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #bestfriend"
-      },
-      "tiktok": {
-        "caption": "Every baby has one secret rule. So does he. What's yours?\n\n#roblox #robloxanimation #lightsoutnursery #bestfriend"
-      },
-      "pin_comment": "What is your best friend's secret rule? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep74_too_heavy",
-      "kind": "animation",
-      "file": "clips/animations/ep74_too_heavy.mp4",
-      "youtube": {
-        "title": "This baby got too HEAVY to lift",
-        "description": "How heavy was yours?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #feelings"
-      },
-      "tiktok": {
-        "caption": "We don't weigh the baby. We weigh its day. How heavy was yours?\nSend this to someone who had a heavy day.\n\n#roblox #robloxanimation #lightsoutnursery #feelings"
-      },
-      "pin_comment": "How heavy was your day? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep60_crib_eleven",
-      "kind": "animation",
-      "file": "clips/animations/ep60_crib_eleven.mp4",
-      "youtube": {
-        "title": "Ten babies, ELEVEN cribs",
-        "description": "Who do you think it's for?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #mystery"
-      },
-      "tiktok": {
-        "caption": "Nobody ever talks about number eleven. Who do you think it's for?\n\n#roblox #robloxanimation #lightsoutnursery #mystery"
-      },
-      "pin_comment": "Send this to somebody. Who in your life needs crib eleven tonight? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep32_the_wing",
-      "kind": "animation",
-      "file": "clips/animations/ep32_the_wing.mp4",
-      "youtube": {
-        "title": "The one room the babies NEVER enter",
-        "description": "Would you hide there?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #creepy"
-      },
-      "tiktok": {
-        "caption": "There's a room even the babies won't go into. Would you hide there?\n\n#roblox #robloxanimation #lightsoutnursery #creepy"
-      },
-      "pin_comment": "Would you hide in there? Why do YOU think they won't go in? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep62_first_word",
-      "kind": "animation",
-      "file": "clips/animations/ep62_first_word.mp4",
-      "youtube": {
-        "title": "Pudge's FIRST word was a mistake",
-        "description": "What was your first word?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #funny"
-      },
-      "tiktok": {
-        "caption": "I trained it for weeks. It learned from the wrong person. What was your first word?\nSend this to the friend who says \"bro\" too much.\n\n#roblox #robloxanimation #lightsoutnursery #funny"
-      },
-      "pin_comment": "What was your first word? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep76_sneeze_swap",
-      "kind": "animation",
-      "file": "clips/animations/ep76_sneeze_swap.mp4",
-      "youtube": {
-        "title": "NEVER stand next to this baby when it sneezes",
-        "description": "Who would you swap with?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #bodyswap"
-      },
-      "tiktok": {
-        "caption": "It sneezed. I looked at myself. From my coworker's face. Who would you swap with?\nSend this to the friend you'd swap with.\n\n#roblox #robloxanimation #lightsoutnursery #bodyswap"
-      },
-      "pin_comment": "Who would you swap with for one day? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep53_the_bear",
-      "kind": "animation",
-      "file": "clips/animations/ep53_the_bear.mp4",
-      "youtube": {
-        "title": "This toy walked 21 YEARS to find someone",
-        "description": "Which toy is still looking for you?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #sad"
-      },
-      "tiktok": {
-        "caption": "He filled out the form himself. Which toy is still looking for you?\n\n#roblox #robloxanimation #lightsoutnursery #sad"
-      },
-      "pin_comment": "It might still be walking. Which toy did you lose? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep19_eight_seconds",
-      "kind": "animation",
-      "file": "clips/animations/ep19_eight_seconds.mp4",
-      "youtube": {
-        "title": "I rocked it perfectly. It woke up in 8 SECONDS.",
-        "description": "Fix it first, or hug first?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #cute"
-      },
-      "tiktok": {
-        "caption": "You can't hug every problem away. Fix it first, or hug first?\n\n#roblox #robloxanimation #lightsoutnursery #cute"
-      },
-      "pin_comment": "Be honest: do you fix it first or hug it first? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep59_phone",
-      "kind": "animation",
-      "file": "clips/animations/ep59_phone.mp4",
-      "youtube": {
-        "title": "The nursery phone rang at 3 AM. NOBODY spoke.",
-        "description": "Who would you call?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #wholesome"
-      },
-      "tiktok": {
-        "caption": "They all slept here once. They still have the number. Who would you call?\n\n#roblox #robloxanimation #lightsoutnursery #wholesome"
-      },
-      "pin_comment": "Who do you call when you can't sleep? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep79_password",
-      "kind": "animation",
-      "file": "clips/animations/ep79_password.mp4",
-      "youtube": {
-        "title": "The babies changed the PASSWORD",
-        "description": "Can you guess it before I do?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #goodnight"
-      },
-      "tiktok": {
-        "caption": "We tried every word we know. Can you guess it before I do?\nSend this to someone you want to say good night to.\n\n#roblox #robloxanimation #lightsoutnursery #goodnight"
-      },
-      "pin_comment": "Did you guess the password? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep65_favourite",
-      "kind": "animation",
-      "file": "clips/animations/ep65_favourite.mp4",
-      "youtube": {
-        "title": "I told EVERY baby it was my favourite",
-        "description": "Who's the favourite in your family?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #siblings"
-      },
-      "tiktok": {
-        "caption": "\"You're my favourite. Don't tell the others.\" They told the others. Who's the favourite in your family?\nSend this to your favourite. Don't tell the others.\n\n#roblox #robloxanimation #lightsoutnursery #siblings"
-      },
-      "pin_comment": "Who's the favourite in your family? Be honest? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep17_laundry",
-      "kind": "animation",
-      "file": "clips/animations/ep17_laundry.mp4",
-      "youtube": {
-        "title": "He sorted SOCKS while this happened",
-        "description": "Is your friend like this too?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #funny"
-      },
-      "tiktok": {
-        "caption": "If the babies are awake, never touch the laundry. Is your friend like this too?\nSend this to the friend who says \"one more\".\n\n#roblox #robloxanimation #lightsoutnursery #funny"
-      },
-      "pin_comment": "Which of your friends is the sock guy? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep69_one_block",
-      "kind": "animation",
-      "file": "clips/animations/ep69_one_block.mp4",
-      "youtube": {
-        "title": "Every night, ONE block goes missing",
-        "description": "Where do the blocks go?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #mystery"
-      },
-      "tiktok": {
-        "caption": "Every night I put Clatter back together. Every night it's a little smaller. Where do the blocks go?\n\n#roblox #robloxanimation #lightsoutnursery #mystery"
-      },
-      "pin_comment": "What did you think was taking the blocks? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep50_how_you_sleep",
-      "kind": "animation",
-      "file": "clips/animations/ep50_how_you_sleep.mp4",
-      "youtube": {
-        "title": "How you SLEEP tells me which baby you were",
-        "description": "Which baby were you?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #personalitytest"
-      },
-      "tiktok": {
-        "caption": "One foot out? Blanket over your face? Which baby were you?\nSend this to someone who sleeps like Pudge.\n\n#roblox #robloxanimation #lightsoutnursery #personalitytest"
-      },
-      "pin_comment": "I'll tell you which baby you were. How do you sleep? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep80_weather",
-      "kind": "animation",
-      "file": "clips/animations/ep80_weather.mp4",
-      "youtube": {
-        "title": "It's raining INSIDE again",
-        "description": "What's your weather today?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #weather"
-      },
-      "tiktok": {
-        "caption": "Every baby makes its own weather. Except one. What's your weather today?\n\n#roblox #robloxanimation #lightsoutnursery #weather"
-      },
-      "pin_comment": "What's your weather today? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep66_bobbin_birthday",
-      "kind": "animation",
-      "file": "clips/animations/ep66_bobbin_birthday.mp4",
-      "youtube": {
-        "title": "A birthday party where NOBODY may look",
-        "description": "Would you peek?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #birthday"
-      },
-      "tiktok": {
-        "caption": "The birthday baby hates being looked at. So we did it like this. Would you peek?\nSend this to your shyest friend.\n\n#roblox #robloxanimation #lightsoutnursery #birthday"
-      },
-      "pin_comment": "Would you have peeked? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep68_lullaby",
-      "kind": "animation",
-      "file": "clips/animations/ep68_lullaby.mp4",
-      "youtube": {
-        "title": "The lullaby has one MISSING line",
-        "description": "Who sang you to sleep?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #lullaby"
-      },
-      "tiktok": {
-        "caption": "For sixty years, the music box stopped one line too early. Who sang you to sleep?\n\n#roblox #robloxanimation #lightsoutnursery #lullaby"
-      },
-      "pin_comment": "Who sang you to sleep when you were little? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep81_dreams",
-      "kind": "animation",
-      "file": "clips/animations/ep81_dreams.mp4",
-      "youtube": {
-        "title": "We found a dream that ISN'T theirs",
-        "description": "What do you keep dreaming about?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #dreams"
-      },
-      "tiktok": {
-        "caption": "Somebody still dreams about this room. What do you keep dreaming about?\n\n#roblox #robloxanimation #lightsoutnursery #dreams"
-      },
-      "pin_comment": "Which place do you keep dreaming about? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep49_last_night",
-      "kind": "animation",
-      "file": "clips/animations/ep49_last_night.mp4",
-      "youtube": {
-        "title": "On my last night, NOBODY slept",
-        "description": "Do you know why?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #wholesome"
-      },
-      "tiktok": {
-        "caption": "They stayed awake on purpose. Do you know why?\n\n#roblox #robloxanimation #lightsoutnursery #wholesome"
-      },
-      "pin_comment": "Would you have taken the day job? 👇",
-      "ready": true
-    },
-    {
-      "id": "ep37_night_25",
-      "kind": "animation",
-      "file": "clips/animations/ep37_night_25.mp4",
-      "youtube": {
-        "title": "On night 25, the babies put ME to bed",
-        "description": "Which baby would tuck YOU in?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #wholesome"
-      },
-      "tiktok": {
-        "caption": "Twenty-five nights without sleep. Then they did this. Which baby would tuck YOU in?\n\n#roblox #robloxanimation #lightsoutnursery #wholesome"
-      },
-      "pin_comment": "Which baby would you want to tuck you in? 👇",
-      "ready": true
-    }
-  ]
+ "_readme": "Upload queue for the daily Shorts task (daily-shorts-buffer). Order = posting order. YouTube + TikTok go out through Zernio, Instagram through Buffer with the TikTok caption. Optional \"platforms\" limits a video to those platforms (EP01-EP03: Instagram only, never upload them to YouTube or TikTok again). Done = Zernio has a post with external_id = id (or an older post is on the channel / in Shorts/youtube_uploads.json); Instagram: Buffer has a post whose text starts with the caption's first line. ready:false = file not pushed yet, skip it.",
+ "videos": [
+  {
+   "id": "ep01_bobbin",
+   "kind": "animation",
+   "file": "clips/animations/ep01_bobbin.mp4",
+   "platforms": [
+    "instagram"
+   ],
+   "youtube": {
+    "title": "You can NEVER look at Bobbin (Roblox animation)",
+    "description": ""
+   },
+   "tiktok": {
+    "caption": "In this nursery, you can never look at Bobbin. How long did YOU last? 👀\n\n#roblox #robloxanimation #blender #lightsoutnursery #horror"
+   },
+   "pin_comment": "How long did YOU last? 👇",
+   "ready": true,
+   "note": "Instagram only: already on YouTube (CDaUbBCsBHM) and TikTok since 18-20 Dec 2026."
+  },
+  {
+   "id": "ep02_clatter",
+   "kind": "animation",
+   "file": "clips/animations/ep02_clatter.mp4",
+   "platforms": [
+    "instagram"
+   ],
+   "youtube": {
+    "title": "In this nursery, you're NOT allowed to run (Roblox animation) #roblox #robloxjumpscare #robloxgames",
+    "description": ""
+   },
+   "tiktok": {
+    "caption": "One victory run ruined EVERYTHING. Who would you put next to Copycat?\n\n#roblox #robloxanimation #blender #lightsoutnursery #funny"
+   },
+   "pin_comment": "Who would you put next to Copycat? 👇",
+   "ready": true,
+   "note": "Instagram only: already on YouTube (7QsMDjGXl34) and TikTok since 18-20 Dec 2026."
+  },
+  {
+   "id": "ep03_hollow",
+   "kind": "animation",
+   "file": "clips/animations/ep03_hollow.mp4",
+   "platforms": [
+    "instagram"
+   ],
+   "youtube": {
+    "title": "NEVER tuck in Hollow (Roblox animation) #roblox #robloxjumpscare #newgameinroblox #robloxgames",
+    "description": ""
+   },
+   "tiktok": {
+    "caption": "Never tuck in Hollow. Which hint would YOU trust?\n\n#roblox #robloxanimation #blender #lightsoutnursery #creepy"
+   },
+   "pin_comment": "Which hint would YOU trust? 👇",
+   "ready": true,
+   "note": "Instagram only: already on YouTube (9K4YVTJKo2E) and TikTok since 18-20 Dec 2026."
+  },
+  {
+   "id": "ep04_wisp",
+   "kind": "animation",
+   "file": "clips/animations/ep04_wisp.mp4",
+   "youtube": {
+    "title": "In this nursery, the lights NEVER go out (Roblox animation)",
+    "description": "Did YOURS go dark on night one?\n\n▶ Play Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n#roblox #robloxanimation #blender #lightsoutnursery #creepy"
+   },
+   "tiktok": {
+    "caption": "In this nursery, the lights never go out. Did YOURS go dark on night one?\n\n#roblox #robloxanimation #blender #lightsoutnursery #creepy"
+   },
+   "pin_comment": "Did you relight it in time on your first night? 👇",
+   "ready": true,
+   "note": "YouTube: video snXi3Uz-068 was uploaded through Windsor on 19 Dec and publishes 22 Dec 19:30 (in Shorts/youtube_uploads.json): never upload it again."
+  },
+  {
+   "id": "ep05_mossy",
+   "kind": "animation",
+   "file": "clips/animations/ep05_mossy.mp4",
+   "youtube": {
+    "title": "In this nursery, it's NEVER allowed to get quiet (Roblox animation)",
+    "description": "What would YOU play for Mossy?\n\n▶ Play Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n#roblox #robloxanimation #blender #lightsoutnursery #funny"
+   },
+   "tiktok": {
+    "caption": "In this nursery, it's never allowed to get quiet. What would YOU play for Mossy?\n\n#roblox #robloxanimation #blender #lightsoutnursery #funny"
+   },
+   "pin_comment": "What song would you wind the music box to? 🎵👇",
+   "ready": true
+  },
+  {
+   "id": "ep06_drip",
+   "kind": "animation",
+   "file": "clips/animations/ep06_drip.mp4",
+   "youtube": {
+    "title": "Drip's blanket goes COLD every 40 seconds (Roblox animation)",
+    "description": "How many trips would YOU make?\n\n▶ Play Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n#roblox #robloxanimation #blender #lightsoutnursery #funny"
+   },
+   "tiktok": {
+    "caption": "Drip's blanket goes cold every 40 seconds. How many trips would YOU make?\n\n#roblox #robloxanimation #blender #lightsoutnursery #funny"
+   },
+   "pin_comment": "How many hearth trips before you'd quit? 🔥👇",
+   "ready": true
+  },
+  {
+   "id": "ep07_copycat",
+   "kind": "animation",
+   "file": "clips/animations/ep07_copycat.mp4",
+   "youtube": {
+    "title": "Copycat's rule changes EVERY night (Roblox animation)",
+    "description": "Who would YOU put next to it?\n\n▶ Play Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n#roblox #robloxanimation #blender #lightsoutnursery #creepy"
+   },
+   "tiktok": {
+    "caption": "Copycat's rule changes every night. Who would YOU put next to it?\n\n#roblox #robloxanimation #blender #lightsoutnursery #creepy"
+   },
+   "pin_comment": "Which neighbor would you give Copycat? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep08_pudge_nibs",
+   "kind": "animation",
+   "file": "clips/animations/ep08_pudge_nibs.mp4",
+   "youtube": {
+    "title": "Two hungry babies. ONE cookie. 8 seconds. (Roblox animation)",
+    "description": "Who would YOU feed first?\n\n▶ Play Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n#roblox #robloxanimation #blender #lightsoutnursery #funny"
+   },
+   "tiktok": {
+    "caption": "Two hungry babies, one cookie, 8 seconds. Who would YOU feed first?\n\n#roblox #robloxanimation #blender #lightsoutnursery #funny"
+   },
+   "pin_comment": "Pudge or Nibs: who gets the cookie? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep09_clatter_piano",
+   "kind": "animation",
+   "file": "clips/animations/ep09_clatter_piano.mp4",
+   "youtube": {
+    "title": "NEVER smash the piano near Clatter (Roblox animation)",
+    "description": "Can YOU play the moon's lullaby?\n\n▶ Play Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n#roblox #robloxanimation #blender #lightsoutnursery #piano"
+   },
+   "tiktok": {
+    "caption": "Never smash the piano near Clatter. Can YOU play the moon's lullaby?\n\n#roblox #robloxanimation #blender #lightsoutnursery #piano"
+   },
+   "pin_comment": "G E C E G C. Can you play the moon's lullaby? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep10_snowball",
+   "kind": "animation",
+   "file": "clips/animations/ep10_snowball.mp4",
+   "youtube": {
+    "title": "The EASIEST baby is the one you forget (Roblox animation)",
+    "description": "Which one do YOU always forget?\n\n▶ Play Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n#roblox #robloxanimation #blender #lightsoutnursery #relatable"
+   },
+   "tiktok": {
+    "caption": "The easiest baby is the one you forget. Which one do YOU always forget?\n\n#roblox #robloxanimation #blender #lightsoutnursery #relatable"
+   },
+   "pin_comment": "Which baby do you always forget? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep11_bobbin_nightmare",
+   "kind": "animation",
+   "file": "clips/animations/ep11_bobbin_nightmare.mp4",
+   "youtube": {
+    "title": "8 seconds to save Bobbin. 3 seconds to look. (Roblox animation)",
+    "description": "Could YOU do it?\n\n▶ Play Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n#roblox #robloxanimation #blender #lightsoutnursery #creepy"
+   },
+   "tiktok": {
+    "caption": "8 seconds to save Bobbin, 3 seconds to look. Could YOU do it?\n\n#roblox #robloxanimation #blender #lightsoutnursery #creepy"
+   },
+   "pin_comment": "Could you shoo the shadows without staring? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep12_sanity",
+   "kind": "animation",
+   "file": "clips/animations/ep12_sanity.mp4",
+   "youtube": {
+    "title": "If you hear WHISPERS in this nursery, count the babies (Roblox animation)",
+    "description": "Have YOU heard them?\n\n▶ Play Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n#roblox #robloxanimation #blender #lightsoutnursery #creepy"
+   },
+   "tiktok": {
+    "caption": "If you hear whispers in this nursery, count the babies. Have YOU heard them?\n\n#roblox #robloxanimation #blender #lightsoutnursery #creepy"
+   },
+   "pin_comment": "Have you ever heard the whispers? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep13_night_clock",
+   "kind": "animation",
+   "file": "clips/animations/ep13_night_clock.mp4",
+   "youtube": {
+    "title": "In this nursery, the night goes FASTER if you do nothing (Roblox animation)",
+    "description": "Who's worse: me or my coworker?\n\n▶ Play Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n#roblox #robloxanimation #blender #lightsoutnursery #funny"
+   },
+   "tiktok": {
+    "caption": "In this nursery, the night goes faster if you do nothing. Who's worse: me or my coworker?\n\n#roblox #robloxanimation #blender #lightsoutnursery #funny"
+   },
+   "pin_comment": "Who's worse at this job: me or my coworker? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep14_hollow_leave",
+   "kind": "animation",
+   "file": "clips/animations/ep14_hollow_leave.mp4",
+   "youtube": {
+    "title": "The only way to calm Hollow is to LEAVE (Roblox animation)",
+    "description": "Who do you help first?\n\n▶ Play Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n#roblox #robloxanimation #blender #lightsoutnursery #funny"
+   },
+   "tiktok": {
+    "caption": "One baby needs you close. One needs you gone. Who do you help first?\n\n#roblox #robloxanimation #blender #lightsoutnursery #funny"
+   },
+   "pin_comment": "Who would you help first: Pudge or Hollow? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep28_toys_awake",
+   "kind": "animation",
+   "file": "clips/animations/ep28_toys_awake.mp4",
+   "youtube": {
+    "title": "One of these toys is AWAKE (Roblox animation)",
+    "description": "Which one did you pick?\n\n▶ Play Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n#roblox #robloxanimation #blender #lightsoutnursery #creepy"
+   },
+   "tiktok": {
+    "caption": "Four toys. One is awake. Which one did you pick?\n\n#roblox #robloxanimation #blender #lightsoutnursery #creepy"
+   },
+   "pin_comment": "Which one did you pick? Teddy, blocks, spool or cat? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep26_hollow_follows",
+   "kind": "animation",
+   "file": "clips/animations/ep26_hollow_follows.mp4",
+   "youtube": {
+    "title": "Leave Hollow alone and it FOLLOWS you (Roblox animation)",
+    "description": "Which baby follows you?\n\n▶ Play Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n#roblox #robloxanimation #blender #lightsoutnursery #creepy"
+   },
+   "tiktok": {
+    "caption": "I left Hollow alone for two nights. Now it won't leave me. Which baby follows you?\n\n#roblox #robloxanimation #blender #lightsoutnursery #creepy"
+   },
+   "pin_comment": "Which baby would you want to follow you forever? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep22_door_vote",
+   "kind": "animation",
+   "file": "clips/animations/ep22_door_vote.mp4",
+   "youtube": {
+    "title": "You can't LEAVE this nursery without a vote (Roblox animation)",
+    "description": "Would you vote yes or no?\n\n▶ Play Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n#roblox #robloxanimation #blender #lightsoutnursery #funny"
+   },
+   "tiktok": {
+    "caption": "You need a vote to go home. Would you vote yes or no?\n\n#roblox #robloxanimation #blender #lightsoutnursery #funny"
+   },
+   "pin_comment": "Go home or stay one more night? Vote here: YES or NO? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep21_who_first",
+   "kind": "animation",
+   "file": "clips/animations/ep21_who_first.mp4",
+   "youtube": {
+    "title": "Who wakes up FIRST? You have 3 seconds. (Roblox animation)",
+    "description": "Who wakes up first?\n\n▶ Play Lights Out Nursery on Roblox: https://www.roblox.com/games/115748613987400/Lights-Out-Nursery\n\n#roblox #robloxanimation #blender #lightsoutnursery #puzzle"
+   },
+   "tiktok": {
+    "caption": "Three rules just broke. Who wakes up first?\n\n#roblox #robloxanimation #blender #lightsoutnursery #puzzle"
+   },
+   "pin_comment": "Did you get it right? No cheating. Who did you pick? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep30_hurry",
+   "kind": "animation",
+   "file": "clips/animations/ep30_hurry.mp4",
+   "youtube": {
+    "title": "HURRY. But never run.",
+    "description": "Run or walk?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #funny"
+   },
+   "tiktok": {
+    "caption": "Mossy needs you fast. Clatter needs you slow. Run or walk?\n\n#roblox #robloxanimation #blender #lightsoutnursery #funny"
+   },
+   "pin_comment": "Be honest: run or walk? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep23_ghost",
+   "kind": "animation",
+   "file": "clips/animations/ep23_ghost.mp4",
+   "youtube": {
+    "title": "My coworker brings a GHOST to work",
+    "description": "Which baby would you bring to work?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #wholesome"
+   },
+   "tiktok": {
+    "caption": "Somebody here is scared of the dark. Which baby would you bring to work?\n\n#roblox #robloxanimation #blender #lightsoutnursery #wholesome"
+   },
+   "pin_comment": "Which baby would you want following you at night? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep27_skip_night",
+   "kind": "animation",
+   "file": "clips/animations/ep27_skip_night.mp4",
+   "youtube": {
+    "title": "He found a way to SKIP the night",
+    "description": "Would you do it?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #funny"
+   },
+   "tiktok": {
+    "caption": "One heart to skip a whole night. Would you do it?\n\n#roblox #robloxanimation #blender #lightsoutnursery #funny"
+   },
+   "pin_comment": "One heart to skip the night. Deal or no deal? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep16_five_rules",
+   "kind": "animation",
+   "file": "clips/animations/ep16_five_rules.mp4",
+   "youtube": {
+    "title": "5 rules. Break ONE and they wake up.",
+    "description": "Which would you break first?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #creepy"
+   },
+   "tiktok": {
+    "caption": "Five rules. My coworker broke four in ten seconds. Which would you break first?\n\n#roblox #robloxanimation #blender #lightsoutnursery #creepy"
+   },
+   "pin_comment": "Which rule would YOU break first? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep24_two_seconds",
+   "kind": "animation",
+   "file": "clips/animations/ep24_two_seconds.mp4",
+   "youtube": {
+    "title": "When its eyes light up, you have TWO seconds",
+    "description": "What's the fastest save you've ever made?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #funny"
+   },
+   "tiktok": {
+    "caption": "Eyes on. Two seconds. What's the fastest save you've ever made?\n\n#roblox #robloxanimation #blender #lightsoutnursery #funny"
+   },
+   "pin_comment": "What's the closest save you've ever made? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep46_wrong_baby",
+   "kind": "animation",
+   "file": "clips/animations/ep46_wrong_baby.mp4",
+   "youtube": {
+    "title": "The nightmares picked the WRONG baby",
+    "description": "Who needs saving?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #overpowered"
+   },
+   "tiktok": {
+    "caption": "Five shadows against one Hollow. Who needs saving?\n\n#roblox #robloxanimation #blender #lightsoutnursery #overpowered"
+   },
+   "pin_comment": "Who wins: five nightmares or one Hollow? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep25_four_crates",
+   "kind": "animation",
+   "file": "clips/animations/ep25_four_crates.mp4",
+   "youtube": {
+    "title": "I work ALONE tonight. Four crates came.",
+    "description": "What's in the last one?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #creepy"
+   },
+   "tiktok": {
+    "caption": "One caretaker means three crates. Four came. What's in the last one?\n\n#roblox #robloxanimation #blender #lightsoutnursery #creepy"
+   },
+   "pin_comment": "Which baby did you think was in the fourth crate? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep18_seventh_firefly",
+   "kind": "animation",
+   "file": "clips/animations/ep18_seventh_firefly.mp4",
+   "youtube": {
+    "title": "Never catch the SEVENTH firefly",
+    "description": "Would you have caught the seventh?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #creepy"
+   },
+   "tiktok": {
+    "caption": "Six fireflies go in the jar. Would you have caught the seventh?\n\n#roblox #robloxanimation #blender #lightsoutnursery #creepy"
+   },
+   "pin_comment": "Would you have caught number seven? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep38_june",
+   "kind": "animation",
+   "file": "clips/animations/ep38_june.mp4",
+   "youtube": {
+    "title": "I only see her for TWENTY seconds a day",
+    "description": "What would you say?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #crush"
+   },
+   "tiktok": {
+    "caption": "He gets twenty seconds with her. What would you say?\n\n#roblox #robloxanimation #blender #lightsoutnursery #crush"
+   },
+   "pin_comment": "You have 20 seconds with your crush. What do you say? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep15_never_chase",
+   "kind": "animation",
+   "file": "clips/animations/ep15_never_chase.mp4",
+   "youtube": {
+    "title": "NEVER chase a loose baby",
+    "description": "How many have you had awake at once?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #funny"
+   },
+   "tiktok": {
+    "caption": "Never chase a loose baby. How many have you had awake at once?\n\n#roblox #robloxanimation #blender #lightsoutnursery #funny"
+   },
+   "pin_comment": "What's the most babies you've had loose at once? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep20_grows",
+   "kind": "animation",
+   "file": "clips/animations/ep20_grows.mp4",
+   "youtube": {
+    "title": "This baby GROWS when it wakes up",
+    "description": "Which baby would scare you most?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #creepy"
+   },
+   "tiktok": {
+    "caption": "They get bigger when they wake up. Which baby would scare you most?\n\n#roblox #robloxanimation #blender #lightsoutnursery #creepy"
+   },
+   "pin_comment": "Which baby would scare you most at full size? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep39_nana",
+   "kind": "animation",
+   "file": "clips/animations/ep39_nana.mp4",
+   "youtube": {
+    "title": "The STRONGEST caretaker is 84 years old",
+    "description": "Who could beat her?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #overpowered"
+   },
+   "tiktok": {
+    "caption": "She took off her glasses. That was it. Who could beat her?\n\n#roblox #robloxanimation #blender #lightsoutnursery #overpowered"
+   },
+   "pin_comment": "How many nights could you last against Nana's record? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep64_same_monster",
+   "kind": "animation",
+   "file": "clips/animations/ep64_same_monster.mp4",
+   "youtube": {
+    "title": "The babies all draw the same MONSTER",
+    "description": "Did you see it before I did?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #creepy"
+   },
+   "tiktok": {
+    "caption": "Ten drawings. One monster. It comes every night. Did you see it before I did?\n\n#roblox #robloxanimation #lightsoutnursery #creepy"
+   },
+   "pin_comment": "When did you know who the monster was? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep72_sold_coworker",
+   "kind": "animation",
+   "file": "clips/animations/ep72_sold_coworker.mp4",
+   "youtube": {
+    "title": "The babies SOLD my coworker",
+    "description": "How many cookies would you pay?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #funny"
+   },
+   "tiktok": {
+    "caption": "\"Used. A little tired. Comes with a hat.\" How many cookies would you pay?\nSend this to the coworker you'd sell for three cookies.\n\n#roblox #robloxanimation #lightsoutnursery #funny"
+   },
+   "pin_comment": "How many cookies would you pay for him? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep40_cookie",
+   "kind": "animation",
+   "file": "clips/animations/ep40_cookie.mp4",
+   "youtube": {
+    "title": "WHO ate the midnight cookie?",
+    "description": "Did you catch it before he did?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #mystery"
+   },
+   "tiktok": {
+    "caption": "Five suspects. One cookie. Did you catch it before he did?\nSend this to the friend who ate the last cookie.\n\n#roblox #robloxanimation #lightsoutnursery #mystery"
+   },
+   "pin_comment": "Who did you suspect first? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep45_only_three",
+   "kind": "animation",
+   "file": "clips/animations/ep45_only_three.mp4",
+   "youtube": {
+    "title": "Only THREE can come home. I have four.",
+    "description": "Who stays behind?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #wholesome"
+   },
+   "tiktok": {
+    "caption": "Four babies. Three places. Who stays behind?\n\n#roblox #robloxanimation #lightsoutnursery #wholesome"
+   },
+   "pin_comment": "Which three would you take home? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep56_eleven_times",
+   "kind": "animation",
+   "file": "clips/animations/ep56_eleven_times.mp4",
+   "youtube": {
+    "title": "This baby was returned ELEVEN times",
+    "description": "Would you have sent it back?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #emotional"
+   },
+   "tiktok": {
+    "caption": "Reason: too loud. Then one night it was quiet. Would you have sent it back?\nSend this to your loudest friend.\n\n#roblox #robloxanimation #lightsoutnursery #emotional"
+   },
+   "pin_comment": "What's one thing people always tell you you're \"too much\" of? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep58_sandman",
+   "kind": "animation",
+   "file": "clips/animations/ep58_sandman.mp4",
+   "youtube": {
+    "title": "The SANDMAN called in sick",
+    "description": "Why are you still awake?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #funny"
+   },
+   "tiktok": {
+    "caption": "One grain per person. He heard \"one crane.\" Why are you still awake?\nSend this to someone who's still on their phone at 3 AM.\n\n#roblox #robloxanimation #lightsoutnursery #funny"
+   },
+   "pin_comment": "What time is it where you are, and why are you still awake? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep35_midnight",
+   "kind": "animation",
+   "file": "clips/animations/ep35_midnight.mp4",
+   "youtube": {
+    "title": "NEVER hold a baby at midnight",
+    "description": "What do you do at midnight?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #funny"
+   },
+   "tiktok": {
+    "caption": "Two arms. One baby. One cookie. What do you do at midnight?\n\n#roblox #robloxanimation #lightsoutnursery #funny"
+   },
+   "pin_comment": "Eight seconds, no free hands. What do you do? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep54_strike",
+   "kind": "animation",
+   "file": "clips/animations/ep54_strike.mp4",
+   "youtube": {
+    "title": "The babies went on STRIKE",
+    "description": "What would be on your sign?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #funny"
+   },
+   "tiktok": {
+    "caption": "Nine demands. My coworker lost all of them. What would be on your sign?\nSend this to someone who needs a break.\n\n#roblox #robloxanimation #lightsoutnursery #funny"
+   },
+   "pin_comment": "You're on strike. What does your sign say? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep70_bobbin_sees_you",
+   "kind": "animation",
+   "file": "clips/animations/ep70_bobbin_sees_you.mp4",
+   "youtube": {
+    "title": "This baby can see YOU right now",
+    "description": "Did you look away?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #bedtime"
+   },
+   "tiktok": {
+    "caption": "It won't fall asleep while you're watching. Did you look away?\n\n#roblox #robloxanimation #lightsoutnursery #bedtime"
+   },
+   "pin_comment": "Be honest: did you look away? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep52_reviews",
+   "kind": "animation",
+   "file": "clips/animations/ep52_reviews.mp4",
+   "youtube": {
+    "title": "The babies leave REVIEWS and mine are bad",
+    "description": "What would your baby write about you?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #funny"
+   },
+   "tiktok": {
+    "caption": "One star: \"He walks.\" What would your baby write about you?\n\n#roblox #robloxanimation #lightsoutnursery #funny"
+   },
+   "pin_comment": "What would your one-star review say? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep42_aura",
+   "kind": "animation",
+   "file": "clips/animations/ep42_aura.mp4",
+   "youtube": {
+    "title": "This baby has more AURA than you",
+    "description": "How much aura is that?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #aura"
+   },
+   "tiktok": {
+    "caption": "It opened ONE eye. How much aura is that?\nSend this to someone with negative aura.\n\n#roblox #robloxanimation #lightsoutnursery #aura"
+   },
+   "pin_comment": "Be honest: how much aura do you have? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep31_night_50",
+   "kind": "animation",
+   "file": "clips/animations/ep31_night_50.mp4",
+   "youtube": {
+    "title": "On night 50, a SECRET baby arrives",
+    "description": "How long did you wait?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #funny"
+   },
+   "tiktok": {
+    "caption": "I waited fifty nights for the secret baby. How long did you wait?\n\n#roblox #robloxanimation #lightsoutnursery #funny"
+   },
+   "pin_comment": "Have you met the secret baby? What night was it? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep78_tomorrow",
+   "kind": "animation",
+   "file": "clips/animations/ep78_tomorrow.mp4",
+   "youtube": {
+    "title": "This baby monitor shows TOMORROW",
+    "description": "Would you want to see it?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #future"
+   },
+   "tiktok": {
+    "caption": "Tomorrow, every crib is empty. Would you want to see it?\n\n#roblox #robloxanimation #lightsoutnursery #future"
+   },
+   "pin_comment": "Would you want to see tomorrow? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep71_hide_and_seek",
+   "kind": "animation",
+   "file": "clips/animations/ep71_hide_and_seek.mp4",
+   "youtube": {
+    "title": "We've been playing hide and seek since OCTOBER",
+    "description": "When did you see it?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #hideandseek"
+   },
+   "tiktok": {
+    "caption": "One player left. Nobody can find Hollow. When did you see it?\nSend this to the friend who always wins hide and seek.\n\n#roblox #robloxanimation #lightsoutnursery #hideandseek"
+   },
+   "pin_comment": "When did you spot Hollow for the first time? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep36_three_hearts",
+   "kind": "animation",
+   "file": "clips/animations/ep36_three_hearts.mp4",
+   "youtube": {
+    "title": "3 hearts gone. The BALLOON is coming.",
+    "description": "How did you lose yours?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #funny"
+   },
+   "tiktok": {
+    "caption": "We lost all three hearts in the dumbest way. How did you lose yours?\n\n#roblox #robloxanimation #lightsoutnursery #funny"
+   },
+   "pin_comment": "How did you lose your last heart? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep44_preston",
+   "kind": "animation",
+   "file": "clips/animations/ep44_preston.mp4",
+   "youtube": {
+    "title": "The new guy BOUGHT everything. Except one thing.",
+    "description": "What can't he buy?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #lifelesson"
+   },
+   "tiktok": {
+    "caption": "He can buy the whole room. What can't he buy?\nSend this to the friend who buys everything.\n\n#roblox #robloxanimation #lightsoutnursery #lifelesson"
+   },
+   "pin_comment": "What is one thing coins should never buy? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep63_never_count",
+   "kind": "animation",
+   "file": "clips/animations/ep63_never_count.mp4",
+   "youtube": {
+    "title": "NEVER count the babies in this nursery",
+    "description": "How far did you get?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #sleep"
+   },
+   "tiktok": {
+    "caption": "Nobody has ever made it to ten. How far did you get?\n\n#roblox #robloxanimation #lightsoutnursery #sleep"
+   },
+   "pin_comment": "How far did you get before you got sleepy? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep55_three_am",
+   "kind": "animation",
+   "file": "clips/animations/ep55_three_am.mp4",
+   "youtube": {
+    "title": "NOBODY remembers what happens at 3 AM",
+    "description": "Would you watch the tape?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #mystery"
+   },
+   "tiktok": {
+    "caption": "I wrote myself a note. I wrote back. Would you watch the tape?\nSend this to someone who forgets everything.\n\n#roblox #robloxanimation #lightsoutnursery #mystery"
+   },
+   "pin_comment": "Would you rather remember it, or play it for the first time again? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep47_june2",
+   "kind": "animation",
+   "file": "clips/animations/ep47_june2.mp4",
+   "youtube": {
+    "title": "She has NEVER seen them asleep",
+    "description": "Who do they wait for?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #lovestory"
+   },
+   "tiktok": {
+    "caption": "He only knows them at night. She only knows them by day. Who do they wait for?\n\n#roblox #robloxanimation #lightsoutnursery #lovestory"
+   },
+   "pin_comment": "Which baby do you think waits at the door the longest? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep33_moonlit",
+   "kind": "animation",
+   "file": "clips/animations/ep33_moonlit.mp4",
+   "youtube": {
+    "title": "72 nights for ONE glowing baby",
+    "description": "Do you have a Moonlit baby?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #funny"
+   },
+   "tiktok": {
+    "caption": "I tried 24 times. He tried once. Do you have a Moonlit baby?\n\n#roblox #robloxanimation #lightsoutnursery #funny"
+   },
+   "pin_comment": "Do you have a Moonlit one yet? Which baby? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep75_trial",
+   "kind": "animation",
+   "file": "clips/animations/ep75_trial.mp4",
+   "youtube": {
+    "title": "The babies put me on TRIAL",
+    "description": "Guilty or not guilty?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #court"
+   },
+   "tiktok": {
+    "caption": "The crime: \"Just one more minute.\" It was forty-one. Guilty or not guilty?\n\n#roblox #robloxanimation #lightsoutnursery #court"
+   },
+   "pin_comment": "Guilty or not guilty? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep61_snowball",
+   "kind": "animation",
+   "file": "clips/animations/ep61_snowball.mp4",
+   "youtube": {
+    "title": "NEVER wake up Snowball",
+    "description": "Are you sure you're awake?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #plottwist"
+   },
+   "tiktok": {
+    "caption": "I looked into its dream. Somebody waved back. Are you sure you're awake?\n\n#roblox #robloxanimation #lightsoutnursery #plottwist"
+   },
+   "pin_comment": "Be honest: what was the last dream you remember? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep34_hat",
+   "kind": "animation",
+   "file": "clips/animations/ep34_hat.mp4",
+   "youtube": {
+    "title": "Someone knits TINY hats at 3 AM",
+    "description": "Who do you think it is?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #wholesome"
+   },
+   "tiktok": {
+    "caption": "Somebody here knits at 3 AM. Who do you think it is?\n\n#roblox #robloxanimation #lightsoutnursery #wholesome"
+   },
+   "pin_comment": "Which baby should get the next hat? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep73_never_asleep",
+   "kind": "animation",
+   "file": "clips/animations/ep73_never_asleep.mp4",
+   "youtube": {
+    "title": "He snores on the job EVERY night. Then I found out why.",
+    "description": "Who snores in your house?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #coworker"
+   },
+   "tiktok": {
+    "caption": "I reported him. Then nobody slept. Who snores in your house?\nSend this to someone who snores.\n\n#roblox #robloxanimation #lightsoutnursery #coworker"
+   },
+   "pin_comment": "Who's the loudest snorer in your house? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep67_the_moon",
+   "kind": "animation",
+   "file": "clips/animations/ep67_the_moon.mp4",
+   "youtube": {
+    "title": "Once a month we babysit the MOON",
+    "description": "Is there a moon outside your window tonight?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #moon"
+   },
+   "tiktok": {
+    "caption": "That's why some nights there isn't one. Is there a moon outside your window tonight?\n\n#roblox #robloxanimation #lightsoutnursery #moon"
+   },
+   "pin_comment": "Go look. Is there a moon tonight? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep51_monitor",
+   "kind": "animation",
+   "file": "clips/animations/ep51_monitor.mp4",
+   "youtube": {
+    "title": "She heard EVERYTHING I told the baby",
+    "description": "Would you ever come back?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #crush"
+   },
+   "tiktok": {
+    "caption": "Three weeks of secrets. One green light. Would you ever come back?\nSend this to someone who can't talk to their crush.\n\n#roblox #robloxanimation #lightsoutnursery #crush"
+   },
+   "pin_comment": "What's the worst thing your crush could have heard? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep29_wrong_hints",
+   "kind": "animation",
+   "file": "clips/animations/ep29_wrong_hints.mp4",
+   "youtube": {
+    "title": "He read every hint WRONG",
+    "description": "Which one would you mess up?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #funny"
+   },
+   "tiktok": {
+    "caption": "Every baby has a hint. He got all of them wrong. Which one would you mess up?\nSend this to the friend who never reads the instructions.\n\n#roblox #robloxanimation #lightsoutnursery #funny"
+   },
+   "pin_comment": "Which baby would YOU get wrong first? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep57_interview",
+   "kind": "animation",
+   "file": "clips/animations/ep57_interview.mp4",
+   "youtube": {
+    "title": "The babies do the job INTERVIEW here",
+    "description": "Would the babies hire you?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #wholesome"
+   },
+   "tiktok": {
+    "caption": "Three diplomas. Rejected. Would the babies hire you?\n\n#roblox #robloxanimation #lightsoutnursery #wholesome"
+   },
+   "pin_comment": "Which baby would you want to be interviewed by? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep48_photo",
+   "kind": "animation",
+   "file": "clips/animations/ep48_photo.mp4",
+   "youtube": {
+    "title": "My coworker's photo hangs BACKWARDS",
+    "description": "What is he hiding?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #plottwist"
+   },
+   "tiktok": {
+    "caption": "He turns it around every night. What is he hiding?\n\n#roblox #robloxanimation #lightsoutnursery #plottwist"
+   },
+   "pin_comment": "Did you guess who was in the photo? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep77_shadows",
+   "kind": "animation",
+   "file": "clips/animations/ep77_shadows.mp4",
+   "youtube": {
+    "title": "The babies sleep. Their SHADOWS don't.",
+    "description": "Whose is it?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #shadow"
+   },
+   "tiktok": {
+    "caption": "Ten babies. One shadow too many. Whose is it?\n\n#roblox #robloxanimation #lightsoutnursery #shadow"
+   },
+   "pin_comment": "What does your shadow do at night? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep41_copycat",
+   "kind": "animation",
+   "file": "clips/animations/ep41_copycat.mp4",
+   "youtube": {
+    "title": "Who IS Copycat, really?",
+    "description": "What happens when nobody is there?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #wholesome"
+   },
+   "tiktok": {
+    "caption": "It copies everyone. What happens when nobody is there?\n\n#roblox #robloxanimation #lightsoutnursery #wholesome"
+   },
+   "pin_comment": "Which baby would you copy? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep43_secret_rule",
+   "kind": "animation",
+   "file": "clips/animations/ep43_secret_rule.mp4",
+   "youtube": {
+    "title": "My coworker has a SECRET rule too",
+    "description": "What's yours?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #bestfriend"
+   },
+   "tiktok": {
+    "caption": "Every baby has one secret rule. So does he. What's yours?\n\n#roblox #robloxanimation #lightsoutnursery #bestfriend"
+   },
+   "pin_comment": "What is your best friend's secret rule? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep74_too_heavy",
+   "kind": "animation",
+   "file": "clips/animations/ep74_too_heavy.mp4",
+   "youtube": {
+    "title": "This baby got too HEAVY to lift",
+    "description": "How heavy was yours?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #feelings"
+   },
+   "tiktok": {
+    "caption": "We don't weigh the baby. We weigh its day. How heavy was yours?\nSend this to someone who had a heavy day.\n\n#roblox #robloxanimation #lightsoutnursery #feelings"
+   },
+   "pin_comment": "How heavy was your day? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep60_crib_eleven",
+   "kind": "animation",
+   "file": "clips/animations/ep60_crib_eleven.mp4",
+   "youtube": {
+    "title": "Ten babies, ELEVEN cribs",
+    "description": "Who do you think it's for?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #mystery"
+   },
+   "tiktok": {
+    "caption": "Nobody ever talks about number eleven. Who do you think it's for?\n\n#roblox #robloxanimation #lightsoutnursery #mystery"
+   },
+   "pin_comment": "Send this to somebody. Who in your life needs crib eleven tonight? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep32_the_wing",
+   "kind": "animation",
+   "file": "clips/animations/ep32_the_wing.mp4",
+   "youtube": {
+    "title": "The one room the babies NEVER enter",
+    "description": "Would you hide there?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #creepy"
+   },
+   "tiktok": {
+    "caption": "There's a room even the babies won't go into. Would you hide there?\n\n#roblox #robloxanimation #lightsoutnursery #creepy"
+   },
+   "pin_comment": "Would you hide in there? Why do YOU think they won't go in? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep62_first_word",
+   "kind": "animation",
+   "file": "clips/animations/ep62_first_word.mp4",
+   "youtube": {
+    "title": "Pudge's FIRST word was a mistake",
+    "description": "What was your first word?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #funny"
+   },
+   "tiktok": {
+    "caption": "I trained it for weeks. It learned from the wrong person. What was your first word?\nSend this to the friend who says \"bro\" too much.\n\n#roblox #robloxanimation #lightsoutnursery #funny"
+   },
+   "pin_comment": "What was your first word? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep76_sneeze_swap",
+   "kind": "animation",
+   "file": "clips/animations/ep76_sneeze_swap.mp4",
+   "youtube": {
+    "title": "NEVER stand next to this baby when it sneezes",
+    "description": "Who would you swap with?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #bodyswap"
+   },
+   "tiktok": {
+    "caption": "It sneezed. I looked at myself. From my coworker's face. Who would you swap with?\nSend this to the friend you'd swap with.\n\n#roblox #robloxanimation #lightsoutnursery #bodyswap"
+   },
+   "pin_comment": "Who would you swap with for one day? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep53_the_bear",
+   "kind": "animation",
+   "file": "clips/animations/ep53_the_bear.mp4",
+   "youtube": {
+    "title": "This toy walked 21 YEARS to find someone",
+    "description": "Which toy is still looking for you?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #sad"
+   },
+   "tiktok": {
+    "caption": "He filled out the form himself. Which toy is still looking for you?\n\n#roblox #robloxanimation #lightsoutnursery #sad"
+   },
+   "pin_comment": "It might still be walking. Which toy did you lose? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep19_eight_seconds",
+   "kind": "animation",
+   "file": "clips/animations/ep19_eight_seconds.mp4",
+   "youtube": {
+    "title": "I rocked it perfectly. It woke up in 8 SECONDS.",
+    "description": "Fix it first, or hug first?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #cute"
+   },
+   "tiktok": {
+    "caption": "You can't hug every problem away. Fix it first, or hug first?\n\n#roblox #robloxanimation #lightsoutnursery #cute"
+   },
+   "pin_comment": "Be honest: do you fix it first or hug it first? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep59_phone",
+   "kind": "animation",
+   "file": "clips/animations/ep59_phone.mp4",
+   "youtube": {
+    "title": "The nursery phone rang at 3 AM. NOBODY spoke.",
+    "description": "Who would you call?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #wholesome"
+   },
+   "tiktok": {
+    "caption": "They all slept here once. They still have the number. Who would you call?\n\n#roblox #robloxanimation #lightsoutnursery #wholesome"
+   },
+   "pin_comment": "Who do you call when you can't sleep? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep79_password",
+   "kind": "animation",
+   "file": "clips/animations/ep79_password.mp4",
+   "youtube": {
+    "title": "The babies changed the PASSWORD",
+    "description": "Can you guess it before I do?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #goodnight"
+   },
+   "tiktok": {
+    "caption": "We tried every word we know. Can you guess it before I do?\nSend this to someone you want to say good night to.\n\n#roblox #robloxanimation #lightsoutnursery #goodnight"
+   },
+   "pin_comment": "Did you guess the password? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep65_favourite",
+   "kind": "animation",
+   "file": "clips/animations/ep65_favourite.mp4",
+   "youtube": {
+    "title": "I told EVERY baby it was my favourite",
+    "description": "Who's the favourite in your family?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #siblings"
+   },
+   "tiktok": {
+    "caption": "\"You're my favourite. Don't tell the others.\" They told the others. Who's the favourite in your family?\nSend this to your favourite. Don't tell the others.\n\n#roblox #robloxanimation #lightsoutnursery #siblings"
+   },
+   "pin_comment": "Who's the favourite in your family? Be honest? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep17_laundry",
+   "kind": "animation",
+   "file": "clips/animations/ep17_laundry.mp4",
+   "youtube": {
+    "title": "He sorted SOCKS while this happened",
+    "description": "Is your friend like this too?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #funny"
+   },
+   "tiktok": {
+    "caption": "If the babies are awake, never touch the laundry. Is your friend like this too?\nSend this to the friend who says \"one more\".\n\n#roblox #robloxanimation #lightsoutnursery #funny"
+   },
+   "pin_comment": "Which of your friends is the sock guy? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep69_one_block",
+   "kind": "animation",
+   "file": "clips/animations/ep69_one_block.mp4",
+   "youtube": {
+    "title": "Every night, ONE block goes missing",
+    "description": "Where do the blocks go?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #mystery"
+   },
+   "tiktok": {
+    "caption": "Every night I put Clatter back together. Every night it's a little smaller. Where do the blocks go?\n\n#roblox #robloxanimation #lightsoutnursery #mystery"
+   },
+   "pin_comment": "What did you think was taking the blocks? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep50_how_you_sleep",
+   "kind": "animation",
+   "file": "clips/animations/ep50_how_you_sleep.mp4",
+   "youtube": {
+    "title": "How you SLEEP tells me which baby you were",
+    "description": "Which baby were you?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #personalitytest"
+   },
+   "tiktok": {
+    "caption": "One foot out? Blanket over your face? Which baby were you?\nSend this to someone who sleeps like Pudge.\n\n#roblox #robloxanimation #lightsoutnursery #personalitytest"
+   },
+   "pin_comment": "I'll tell you which baby you were. How do you sleep? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep80_weather",
+   "kind": "animation",
+   "file": "clips/animations/ep80_weather.mp4",
+   "youtube": {
+    "title": "It's raining INSIDE again",
+    "description": "What's your weather today?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #weather"
+   },
+   "tiktok": {
+    "caption": "Every baby makes its own weather. Except one. What's your weather today?\n\n#roblox #robloxanimation #lightsoutnursery #weather"
+   },
+   "pin_comment": "What's your weather today? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep66_bobbin_birthday",
+   "kind": "animation",
+   "file": "clips/animations/ep66_bobbin_birthday.mp4",
+   "youtube": {
+    "title": "A birthday party where NOBODY may look",
+    "description": "Would you peek?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #birthday"
+   },
+   "tiktok": {
+    "caption": "The birthday baby hates being looked at. So we did it like this. Would you peek?\nSend this to your shyest friend.\n\n#roblox #robloxanimation #lightsoutnursery #birthday"
+   },
+   "pin_comment": "Would you have peeked? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep68_lullaby",
+   "kind": "animation",
+   "file": "clips/animations/ep68_lullaby.mp4",
+   "youtube": {
+    "title": "The lullaby has one MISSING line",
+    "description": "Who sang you to sleep?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #lullaby"
+   },
+   "tiktok": {
+    "caption": "For sixty years, the music box stopped one line too early. Who sang you to sleep?\n\n#roblox #robloxanimation #lightsoutnursery #lullaby"
+   },
+   "pin_comment": "Who sang you to sleep when you were little? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep81_dreams",
+   "kind": "animation",
+   "file": "clips/animations/ep81_dreams.mp4",
+   "youtube": {
+    "title": "We found a dream that ISN'T theirs",
+    "description": "What do you keep dreaming about?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #dreams"
+   },
+   "tiktok": {
+    "caption": "Somebody still dreams about this room. What do you keep dreaming about?\n\n#roblox #robloxanimation #lightsoutnursery #dreams"
+   },
+   "pin_comment": "Which place do you keep dreaming about? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep49_last_night",
+   "kind": "animation",
+   "file": "clips/animations/ep49_last_night.mp4",
+   "youtube": {
+    "title": "On my last night, NOBODY slept",
+    "description": "Do you know why?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #wholesome"
+   },
+   "tiktok": {
+    "caption": "They stayed awake on purpose. Do you know why?\n\n#roblox #robloxanimation #lightsoutnursery #wholesome"
+   },
+   "pin_comment": "Would you have taken the day job? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep37_night_25",
+   "kind": "animation",
+   "file": "clips/animations/ep37_night_25.mp4",
+   "youtube": {
+    "title": "On night 25, the babies put ME to bed",
+    "description": "Which baby would tuck YOU in?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #wholesome"
+   },
+   "tiktok": {
+    "caption": "Twenty-five nights without sleep. Then they did this. Which baby would tuck YOU in?\n\n#roblox #robloxanimation #lightsoutnursery #wholesome"
+   },
+   "pin_comment": "Which baby would you want to tuck you in? 👇",
+   "ready": true
+  },
+  {
+   "id": "ep82_bad_word",
+   "kind": "animation",
+   "file": "clips/animations/ep82_bad_word.mp4",
+   "youtube": {
+    "title": "NEVER say this word in front of a baby",
+    "description": "Ten babies heard one word. Then they put on their shoes. When did you guess it?\n\n#roblox #robloxanimation #lightsoutnursery #story"
+   },
+   "tiktok": {
+    "caption": "When did you guess it?\n\n▶ The game is free: search \"Lights Out Nursery\" on Roblox\n\n#roblox #robloxanimation #lightsoutnursery #story"
+   },
+   "pin_comment": "When did you guess the word? 👇",
+   "ready": true
+  }
+ ]
 }
